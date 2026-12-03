@@ -12,6 +12,7 @@ Public site for Paperleaf, the publisher brand for all of the owner's iOS apps (
 - `/privacy.html`, `/support.html`, `/terms.html`: shared for all apps.
 - `/bloom/privacy.html`, `/bloom/support.html`: Bloom's App Store privacy and support URLs, and `AppLinks.privacy` in the app.
 - `/rankwise/privacy.html`, `/rankwise/support.html`: Rankwise's App Store privacy and support URLs.
+- `/acorn/index.html` (landing page with screenshots), `/acorn/privacy.html`, `/acorn/support.html`: Acorn's pages. The app's paywall links to `/acorn/privacy.html`. Landing-page styles are `.hero` and `.shots` in `style.css`.
 - A new app gets its own folder plus a card on `index.html`. Change the "Coming soon" pill to its App Store link once it's live.
 
 ## Rules
