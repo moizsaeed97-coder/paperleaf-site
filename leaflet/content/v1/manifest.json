@@ -13,6 +13,10 @@
       "sha256" : "83d88e20f4293213499581f738339a962a2483c8d0c668dce99327e727911f1c"
     },
     {
+      "name" : "pearls.json",
+      "sha256" : "456ed29373c7e52f945d6bcbd5bd4b63fddb965847de1a1db9cec164e715e819"
+    },
+    {
       "name" : "reference.json",
       "sha256" : "80b88b4f50498231bf100df89d4006c7fc07f694f2185c9be30c71e5c86266e6"
     },
@@ -22,10 +26,10 @@
     }
   ],
   "minAppVersion" : "0.1",
-  "published" : "2026-12-04",
+  "published" : "2026-12-05",
   "topics" : [
     "af-2023",
     "hfref-2022"
   ],
-  "version" : 1
+  "version" : 2
 }
