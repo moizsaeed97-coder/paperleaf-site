@@ -1,0 +1,31 @@
+{
+  "files" : [
+    {
+      "name" : "af-2023.json",
+      "sha256" : "c0cb1dd8986f655b45821fc869eb2c6699aac87a58942a14faeb495fee94df68"
+    },
+    {
+      "name" : "guidelines.json",
+      "sha256" : "4af2bdb70f82fc8282f9aecad07df23b8e0e82a4e54c5388a654e9c2c4c91ea3"
+    },
+    {
+      "name" : "hfref-2022.json",
+      "sha256" : "83d88e20f4293213499581f738339a962a2483c8d0c668dce99327e727911f1c"
+    },
+    {
+      "name" : "reference.json",
+      "sha256" : "80b88b4f50498231bf100df89d4006c7fc07f694f2185c9be30c71e5c86266e6"
+    },
+    {
+      "name" : "trials.json",
+      "sha256" : "9c58500d058647daa41c498df6ad3b00716a5d87d0651f8c27252722a5b0359d"
+    }
+  ],
+  "minAppVersion" : "0.1",
+  "published" : "2026-12-04",
+  "topics" : [
+    "af-2023",
+    "hfref-2022"
+  ],
+  "version" : 1
+}

@@ -1,0 +1,1926 @@
+{
+  "cards": [
+    {
+      "id": "scai-shock",
+      "section": "cath",
+      "title": "SCAI shock stages",
+      "subtitle": "Cardiogenic shock severity, A to E",
+      "summary": "Stage the severity of cardiogenic shock from bedside findings, labs and haemodynamics. The stage is one part of risk: cause, phenotype and other modifiers (such as age and cardiac arrest) matter too, and patients move between stages over time.",
+      "keywords": [
+        "cardiogenic shock",
+        "scai",
+        "shock",
+        "mechanical circulatory support",
+        "lactate"
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "No signs or symptoms of cardiogenic shock yet, but at risk of it, for example a large acute MI, a previous infarct, or acute or acute-on-chronic heart failure.",
+          "domains": [
+            {
+              "title": "Exam",
+              "typical": [
+                "Normal JVP",
+                "Warm and well perfused: strong distal pulses, normal mentation"
+              ],
+              "may": [
+                "Clear lungs"
+              ]
+            },
+            {
+              "title": "Labs",
+              "typical": [
+                "Normal lactate"
+              ],
+              "may": [
+                "Normal (or baseline) kidney function"
+              ]
+            },
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Normotensive (SBP ≥100 mmHg or at baseline)"
+              ],
+              "may": [
+                "If measured invasively: cardiac index ≥2.5 L/min/m² (if acute), CVP ≤10 mmHg, PCWP ≤15 mmHg, PA saturation ≥65%"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Beginning shock",
+          "description": "Clinical evidence of haemodynamic instability (relative hypotension or tachycardia) without hypoperfusion.",
+          "domains": [
+            {
+              "title": "Exam",
+              "typical": [
+                "Elevated JVP",
+                "Warm and well perfused: strong distal pulses, normal mentation"
+              ],
+              "may": [
+                "Rales"
+              ]
+            },
+            {
+              "title": "Labs",
+              "typical": [
+                "Normal lactate"
+              ],
+              "may": [
+                "Minimal acute kidney impairment",
+                "Elevated BNP"
+              ]
+            },
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Hypotension: SBP <90 mmHg, MAP <60 mmHg, or a drop of >30 mmHg from baseline",
+                "Tachycardia: heart rate ≥100 bpm"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C",
+          "name": "Classic shock",
+          "description": "Hypoperfusion needing one intervention (drug or device) beyond volume resuscitation. Relative hypotension is typical but not required.",
+          "domains": [
+            {
+              "title": "Exam",
+              "typical": [
+                "Volume overload"
+              ],
+              "may": [
+                "Looks unwell",
+                "Acute change in mental status",
+                "Feeling of impending doom",
+                "Cold and clammy",
+                "Extensive rales",
+                "Ashen, mottled, dusky or cool extremities",
+                "Delayed capillary refill",
+                "Urine output <30 mL/h"
+              ]
+            },
+            {
+              "title": "Labs",
+              "typical": [
+                "Lactate ≥2 mmol/L"
+              ],
+              "may": [
+                "Creatinine up to 1.5× baseline (or by 0.3 mg/dL), or GFR down by >50%",
+                "Raised liver tests",
+                "Elevated BNP"
+              ]
+            },
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "If measured invasively (strongly recommended): cardiac index <2.2 L/min/m², PCWP >15 mmHg"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D",
+          "name": "Deteriorating",
+          "description": "Like stage C but getting worse: the first support strategy hasn’t restored perfusion, shown by worsening haemodynamics or rising lactate.",
+          "domains": [
+            {
+              "title": "Exam",
+              "typical": [
+                "Any of stage C, with worsening (or no improvement in) signs of hypoperfusion despite initial therapy"
+              ],
+              "may": []
+            },
+            {
+              "title": "Labs",
+              "typical": [
+                "Any of stage C, with lactate rising and persistently >2 mmol/L"
+              ],
+              "may": [
+                "Worsening kidney function",
+                "Worsening liver tests",
+                "Rising BNP"
+              ]
+            },
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Any of stage C, needing escalating doses or more pressors, or a mechanical circulatory support device, to maintain perfusion"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "E",
+          "name": "Extremis",
+          "description": "Actual or impending circulatory collapse.",
+          "domains": [
+            {
+              "title": "Exam",
+              "typical": [
+                "Typically unconscious"
+              ],
+              "may": [
+                "Near pulselessness",
+                "Cardiac collapse",
+                "Multiple defibrillations"
+              ]
+            },
+            {
+              "title": "Labs",
+              "typical": [
+                "Lactate ≥8 mmol/L"
+              ],
+              "may": [
+                "Severe acidosis: pH <7.2, base deficit >10 mEq/L"
+              ]
+            },
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Profound hypotension despite maximal haemodynamic support"
+              ],
+              "may": [
+                "Needing bolus doses of vasopressors"
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Cardiac arrest modifier (A)",
+          "text": "Add the cardiac arrest modifier only after cardiac arrest with impaired mental status: not responding to verbal commands and/or Glasgow Coma Scale <9. It no longer includes brief arrests with a rapid return to normal neurological status."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Naidu SS, Baran DA, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. J Soc Cardiovasc Angiogr Interv. 2022;1(1):100008.",
+          "doi": "10.1016/j.jscai.2021.100008"
+        },
+        {
+          "citation": "Also published in J Am Coll Cardiol. 2022;79:933-946.",
+          "doi": "10.1016/j.jacc.2022.01.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "JSCAI full text (PubMed Central PMC11308837), Table 3 and text on the cardiac arrest modifier",
+        "checkedOn": "2026-11-25",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "Table 3 marks stage E lactate ≥8 mmol/L with a footnote 'a' whose text wasn’t in the PMC version. Check the footnote in the journal PDF.",
+          "In the PMC table, 'CPR (A-modifier)' sits in the stage E row; Leaflet shows the cardiac arrest modifier as a separate note instead."
+        ]
+      }
+    },
+    {
+      "id": "lbbb-stemi",
+      "section": "ecg",
+      "title": "STEMI in LBBB",
+      "subtitle": "Sgarbossa and Smith-modified Sgarbossa",
+      "summary": "LBBB can hide acute coronary occlusion. These criteria look for ST changes that LBBB alone doesn’t explain. Discordant means opposite in direction to the main QRS deflection; concordant means the same direction.",
+      "keywords": [
+        "lbbb",
+        "left bundle branch block",
+        "sgarbossa",
+        "smith",
+        "stemi",
+        "occlusion mi",
+        "st/s ratio"
+      ],
+      "criteriaSets": [
+        {
+          "title": "Smith-modified Sgarbossa",
+          "rule": "Positive if any 1 of the 3 is present (unweighted).",
+          "items": [
+            {
+              "label": "1",
+              "title": "Concordant ST elevation ≥1 mm",
+              "detail": "ST elevation in the same direction as the QRS."
+            },
+            {
+              "label": "2",
+              "title": "Concordant ST depression ≥1 mm in V1, V2 or V3",
+              "detail": ""
+            },
+            {
+              "label": "3",
+              "title": "Excessively discordant ST elevation: ST/S ratio ≤ −0.25",
+              "detail": "In any lead with discordant ST deviation ≥1 mm, divide the ST elevation by the depth of the S wave. Measure ST relative to the PR segment."
+            }
+          ]
+        },
+        {
+          "title": "Original Sgarbossa (GUSTO-1, 1996)",
+          "rule": "Weighted score from 0 to 10; a high score made the diagnosis highly specific.",
+          "items": [
+            {
+              "label": "1",
+              "title": "Concordant ST elevation ≥1 mm",
+              "detail": ""
+            },
+            {
+              "label": "2",
+              "title": "ST depression ≥1 mm in V1, V2 or V3",
+              "detail": ""
+            },
+            {
+              "label": "3",
+              "title": "Discordant ST elevation ≥5 mm",
+              "detail": "The criterion the Smith modification replaces."
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "How they compare",
+          "text": "In Smith 2012 (33 occlusion ECGs, 129 controls), the modified rule had sensitivity 91% and specificity 90%, against 52% and 98% for the weighted Sgarbossa rule and 67% and 90% for the unweighted rule."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Sgarbossa EB, et al. Electrocardiographic diagnosis of evolving acute myocardial infarction in the presence of left bundle-branch block. N Engl J Med. 1996;334:481-487.",
+          "doi": "10.1056/NEJM199602223340801"
+        },
+        {
+          "citation": "Smith SW, et al. Diagnosis of ST-elevation myocardial infarction in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule. Ann Emerg Med. 2012;60:766-776.",
+          "doi": "10.1016/j.annemergmed.2012.07.119"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "PubMed abstracts of both papers (PMID 8559200, 22939607)",
+        "checkedOn": "2026-11-25",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "The point value of each original Sgarbossa criterion and the score cut-off aren’t in the abstract; the NEJM full text couldn’t be opened. Add them only after checking the paper.",
+          "Smith 2012 states the cut-off as '≤ −0.25' in the results and '< −0.25' in the conclusion. Leaflet uses ≤ −0.25; please confirm.",
+          "Both papers studied LBBB, not paced rhythms, so this card doesn’t cover pacing.",
+          "Example tracings still to be drawn."
+        ]
+      }
+    },
+    {
+      "id": "echo-normals",
+      "section": "echo",
+      "title": "Chamber size and function",
+      "subtitle": "ASE/EACVI 2015 normal values and partitions",
+      "summary": "Adult reference ranges from the 2015 chamber quantification update. Where men and women differ, both are shown. Ranges are for 2D transthoracic echo.",
+      "keywords": [
+        "echo",
+        "normal values",
+        "lvef",
+        "ef",
+        "lavi",
+        "la volume",
+        "lv mass",
+        "rwt",
+        "tapse",
+        "rv function",
+        "chamber quantification",
+        "lang"
+      ],
+      "valueTables": [
+        {
+          "title": "LV ejection fraction",
+          "note": "Biplane method of discs.",
+          "rows": [
+            {
+              "label": "Normal, men",
+              "value": "52–72%"
+            },
+            {
+              "label": "Normal, women",
+              "value": "54–74%"
+            },
+            {
+              "label": "Mildly abnormal, men",
+              "value": "41–51%"
+            },
+            {
+              "label": "Mildly abnormal, women",
+              "value": "41–53%"
+            },
+            {
+              "label": "Moderately abnormal",
+              "value": "30–40%"
+            },
+            {
+              "label": "Severely abnormal",
+              "value": "<30%"
+            }
+          ]
+        },
+        {
+          "title": "LA volume index",
+          "note": "mL/m². Maximum LA volume by biplane disc summation or area–length, indexed to BSA. Same for men and women.",
+          "rows": [
+            {
+              "label": "Normal",
+              "value": "16–34"
+            },
+            {
+              "label": "Mildly abnormal",
+              "value": "35–41"
+            },
+            {
+              "label": "Moderately abnormal",
+              "value": "42–48"
+            },
+            {
+              "label": "Severely abnormal",
+              "value": ">48"
+            }
+          ]
+        },
+        {
+          "title": "LV mass and geometry",
+          "note": "Linear method. Concentric if RWT >0.42; hypertrophy if the mass index is above the normal range.",
+          "rows": [
+            {
+              "label": "LV mass index, women",
+              "value": "43–95 g/m²"
+            },
+            {
+              "label": "LV mass index, men",
+              "value": "49–115 g/m²"
+            },
+            {
+              "label": "Relative wall thickness, women",
+              "value": "0.22–0.42"
+            },
+            {
+              "label": "Relative wall thickness, men",
+              "value": "0.24–0.42"
+            }
+          ]
+        },
+        {
+          "title": "RV systolic function: abnormal if",
+          "rows": [
+            {
+              "label": "TAPSE",
+              "value": "<17 mm"
+            },
+            {
+              "label": "Tissue Doppler S′ (tricuspid annulus)",
+              "value": "<9.5 cm/s"
+            },
+            {
+              "label": "Fractional area change",
+              "value": "<35%"
+            },
+            {
+              "label": "RV free wall longitudinal strain",
+              "value": "magnitude <20%"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "In practice",
+          "text": "Normal ranges come from healthy volunteers. Values just outside them are not automatically disease: read them with the whole study and the patient."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Lang RM, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the ASE and EACVI. Eur Heart J Cardiovasc Imaging. 2015;16:233-271 (also J Am Soc Echocardiogr 2015;28:1-39).",
+          "doi": "10.1093/ehjci/jev014"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "Lang 2015 full text (EHJ-CVI, OUP), tables for LV size and function, LA volume, LV mass and RV function",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "RV thresholds are from Lang 2015. The 2025 ASE right heart guideline (Mukherjee, JASE 2025;38:141-186) should be checked for any changed cut-offs.",
+          "Diastolic function is not here yet: it should follow the 2025 ASE diastolic guideline, not 2016."
+        ]
+      }
+    },
+    {
+      "id": "ph-definitions",
+      "section": "cath",
+      "title": "Pulmonary hypertension definitions",
+      "subtitle": "Haemodynamic, 2022 ESC/ERS (Tables 5 and 11)",
+      "summary": "Right heart catheterisation definitions. Pulmonary hypertension is a mean PA pressure above 20 mmHg; about 2 Wood units is both the upper limit of normal PVR and the lowest PVR that carries prognostic weight.",
+      "keywords": [
+        "cpcph",
+        "haemodynamics",
+        "hemodynamics",
+        "ipcph",
+        "mpap",
+        "normal values",
+        "pawp",
+        "ph",
+        "post-capillary",
+        "pre-capillary",
+        "pulmonary hypertension",
+        "pvr",
+        "rhc",
+        "right heart cath",
+        "unclassified",
+        "wedge"
+      ],
+      "valueTables": [
+        {
+          "title": "Definitions at rest",
+          "note": "Every profile also needs mPAP >20 mmHg. mPAP mean pulmonary artery pressure; PAWP pulmonary arterial wedge pressure; PVR pulmonary vascular resistance (Wood units).",
+          "rows": [
+            {
+              "label": "Pulmonary hypertension",
+              "value": "mPAP >20 mmHg"
+            },
+            {
+              "label": "Pre-capillary",
+              "value": "PAWP ≤15 and PVR >2"
+            },
+            {
+              "label": "Isolated post-capillary",
+              "value": "PAWP >15 and PVR ≤2"
+            },
+            {
+              "label": "Combined post- and pre-capillary",
+              "value": "PAWP >15 and PVR >2"
+            },
+            {
+              "label": "Unclassified",
+              "value": "PAWP ≤15 and PVR ≤2"
+            }
+          ]
+        },
+        {
+          "title": "With exercise",
+          "rows": [
+            {
+              "label": "Exercise pulmonary hypertension",
+              "value": "mPAP/CO slope >3 mmHg/L/min between rest and exercise"
+            }
+          ]
+        },
+        {
+          "title": "Normal values at right heart cath",
+          "note": "SvO₂ from a pulmonary artery sample; if it is above 75%, do a saturation run to look for a shunt. PVR = (mPAP − PAWP)/CO; TPR = mPAP/CO; PA compliance = SV/(sPAP − dPAP).",
+          "rows": [
+            {
+              "label": "RA pressure, mean",
+              "value": "2–6 mmHg"
+            },
+            {
+              "label": "PA systolic / diastolic",
+              "value": "15–30 / 4–12 mmHg"
+            },
+            {
+              "label": "PA mean",
+              "value": "8–20 mmHg"
+            },
+            {
+              "label": "PAWP, mean",
+              "value": "≤15 mmHg"
+            },
+            {
+              "label": "Cardiac output",
+              "value": "4–8 L/min"
+            },
+            {
+              "label": "Cardiac index",
+              "value": "2.5–4.0 L/min/m²"
+            },
+            {
+              "label": "Stroke volume / index",
+              "value": "60–100 mL / 33–47 mL/m²"
+            },
+            {
+              "label": "SvO₂ / SaO₂",
+              "value": "65–80% / 95–100%"
+            },
+            {
+              "label": "PVR",
+              "value": "0.3–2.0 WU"
+            },
+            {
+              "label": "PVR index",
+              "value": "3–3.5 WU·m²"
+            },
+            {
+              "label": "Total pulmonary resistance",
+              "value": "<3 WU"
+            },
+            {
+              "label": "PA compliance",
+              "value": ">2.3 mL/mmHg"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Use with the calculator",
+          "text": "The right heart cath calculator works out mPAP, PVR and the transpulmonary gradient from your numbers and names the matching profile."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Humbert M, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J. 2022;43:3618-3731. Tables 5 and 11.",
+          "doi": "10.1093/eurheartj/ehac237"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2022 ESC/ERS guideline full text (Eur Heart J), Table 5 (definitions), Table 11 (normal RHC values) and section 3.1",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": []
+      }
+    },
+    {
+      "id": "as-stages",
+      "section": "echo",
+      "title": "Aortic stenosis severity",
+      "subtitle": "2020 ACC/AHA stages A to D (Table 13)",
+      "summary": "Severity by peak velocity and mean gradient, then staged by symptoms, LV function and flow. Valve area supports the grading but isn’t required to call high-gradient AS severe.",
+      "keywords": [
+        "aortic stenosis",
+        "as",
+        "valve",
+        "vmax",
+        "mean gradient",
+        "ava",
+        "low flow",
+        "low gradient",
+        "tavr",
+        "tavi",
+        "stage"
+      ],
+      "grids": [
+        {
+          "title": "Severity at a glance",
+          "columns": [
+            "Mild",
+            "Moderate",
+            "Severe",
+            "Very severe"
+          ],
+          "rows": [
+            {
+              "label": "Peak velocity (Vmax), m/s",
+              "values": [
+                "2.0–2.9",
+                "3.0–3.9",
+                "≥4",
+                "≥5"
+              ]
+            },
+            {
+              "label": "Mean gradient, mmHg",
+              "values": [
+                "<20",
+                "20–39",
+                "≥40",
+                "≥60"
+              ]
+            },
+            {
+              "label": "Valve area (AVA), cm²",
+              "values": [
+                "—",
+                "—",
+                "Typically ≤1.0",
+                "—"
+              ]
+            },
+            {
+              "label": "Indexed AVA, cm²/m²",
+              "values": [
+                "—",
+                "—",
+                "Typically ≤0.6",
+                "—"
+              ]
+            }
+          ],
+          "note": "Vmax or mean gradient sets the grade. Aortic sclerosis: Vmax <2 m/s with normal leaflet motion. Mild and moderate are stage B; severe is stage C or D. Low-gradient severe AS (D2, D3) is graded by valve area: see the stages below."
+        }
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "Bicuspid or other congenital valve anomaly, or aortic sclerosis.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Vmax <2 m/s with normal leaflet motion"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Progressive",
+          "description": "Mild to moderate leaflet calcification or fibrosis with some reduced motion, or rheumatic commissural fusion.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Mild: Vmax 2.0–2.9 m/s or mean gradient <20 mmHg",
+                "Moderate: Vmax 3.0–3.9 m/s or mean gradient 20–39 mmHg"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C1",
+          "name": "Asymptomatic severe",
+          "description": "Severe calcification or congenital stenosis with severely reduced opening; LVEF normal; no symptoms (exercise testing is reasonable to confirm).",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Vmax ≥4 m/s or mean gradient ≥40 mmHg"
+              ],
+              "may": [
+                "AVA ≤1.0 cm² (AVAi ≤0.6 cm²/m²), not required",
+                "Very severe: Vmax ≥5 m/s or mean gradient ≥60 mmHg"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "C2",
+          "name": "Asymptomatic severe, LV dysfunction",
+          "description": "As C1, with LVEF <50%.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Vmax ≥4 m/s or mean gradient ≥40 mmHg"
+              ],
+              "may": [
+                "AVA ≤1.0 cm² (AVAi ≤0.6 cm²/m²), not required"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "D1",
+          "name": "Symptomatic severe, high gradient",
+          "description": "Symptomatic, with severely reduced leaflet opening.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Vmax ≥4 m/s or mean gradient ≥40 mmHg"
+              ],
+              "may": [
+                "AVA typically ≤1.0 cm², but may be larger with mixed AS and AR"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "D2",
+          "name": "Symptomatic low-flow, low-gradient, reduced EF",
+          "description": "Severely reduced leaflet motion with LVEF <50%.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "AVA ≤1.0 cm² with resting Vmax <4 m/s or mean gradient <40 mmHg",
+                "Dobutamine stress echo: AVA <1.0 cm² with Vmax ≥4 m/s at any flow rate"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D3",
+          "name": "Symptomatic low-gradient, normal EF",
+          "description": "Paradoxical low-flow severe AS with LVEF ≥50%: small LV, increased relative wall thickness, low stroke volume.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "AVA ≤1.0 cm² (AVAi ≤0.6 cm²/m²) with Vmax <4 m/s or mean gradient <40 mmHg",
+                "Stroke volume index <35 mL/m²",
+                "Measured when normotensive (systolic BP <140 mmHg)"
+              ],
+              "may": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Use with the calculators",
+          "text": "The aortic valve area calculator (continuity equation) and the cath valve area calculator (Gorlin, Hakki) give the AVA to compare with these stages."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. J Am Coll Cardiol. 2021;77:e25-e197.",
+          "doi": "10.1016/j.jacc.2020.11.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2020 ACC/AHA valve guideline full text (JACC), Table 13 (Stages of AS)",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "The aortic sclerosis row in the severity table reflects stage A haemodynamics (Vmax <2 m/s)."
+        ]
+      }
+    },
+    {
+      "id": "killip",
+      "section": "cath",
+      "title": "Killip class",
+      "subtitle": "Heart failure after acute MI, I to IV",
+      "summary": "A bedside grading of heart failure in acute MI. It feeds the GRACE and TIMI STEMI scores.",
+      "keywords": [
+        "killip",
+        "acute mi",
+        "stemi",
+        "heart failure",
+        "pulmonary oedema",
+        "cardiogenic shock",
+        "grace"
+      ],
+      "valueTables": [
+        {
+          "title": "Killip class",
+          "rows": [
+            {
+              "label": "I",
+              "value": "No clinical signs of heart failure"
+            },
+            {
+              "label": "II",
+              "value": "Rales or crackles, an S3 or raised JVP"
+            },
+            {
+              "label": "III",
+              "value": "Acute pulmonary oedema"
+            },
+            {
+              "label": "IV",
+              "value": "Cardiogenic shock: hypotension with signs of low output or hypoperfusion"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Killip T, Kimball JT. Treatment of myocardial infarction in a coronary care unit. A two year experience with 250 patients. Am J Cardiol. 1967;20:457-464.",
+          "doi": "10.1016/0002-9149(67)90023-9"
+        },
+        {
+          "citation": "Class definitions as given in: Yildiz SS, et al. Diagnostics (Basel). 2025;15:1191.",
+          "doi": "10.3390/diagnostics15101191"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "Two 2025–2026 papers that define the classes (PMC12110708, PMC13477469); the 1967 original has no abstract",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "Mortality by class from the original 1967 series isn’t shown until it’s checked against the paper."
+        ]
+      }
+    },
+    {
+      "id": "nbg-code",
+      "section": "cath",
+      "title": "Pacemaker mode code",
+      "subtitle": "NASPE/BPEG generic (NBG) code",
+      "summary": "Five letters describe how a pacemaker is set: which chamber it paces, which it senses, how it responds, whether rate modulation is on, and where it paces from more than one site. Most people use the first three or four letters.",
+      "keywords": [
+        "pacemaker",
+        "nbg",
+        "naspe",
+        "bpeg",
+        "ddd",
+        "vvi",
+        "aai",
+        "ddi",
+        "doo",
+        "voo",
+        "rate response",
+        "mode",
+        "magnet"
+      ],
+      "valueTables": [
+        {
+          "title": "I · Chamber paced",
+          "rows": [
+            {
+              "label": "O",
+              "value": "None"
+            },
+            {
+              "label": "A",
+              "value": "Atrium"
+            },
+            {
+              "label": "V",
+              "value": "Ventricle"
+            },
+            {
+              "label": "D",
+              "value": "Dual (A + V)"
+            }
+          ]
+        },
+        {
+          "title": "II · Chamber sensed",
+          "rows": [
+            {
+              "label": "O",
+              "value": "None"
+            },
+            {
+              "label": "A",
+              "value": "Atrium"
+            },
+            {
+              "label": "V",
+              "value": "Ventricle"
+            },
+            {
+              "label": "D",
+              "value": "Dual (A + V)"
+            }
+          ]
+        },
+        {
+          "title": "III · Response to sensing",
+          "rows": [
+            {
+              "label": "O",
+              "value": "None"
+            },
+            {
+              "label": "I",
+              "value": "Inhibited"
+            },
+            {
+              "label": "T",
+              "value": "Triggered"
+            },
+            {
+              "label": "D",
+              "value": "Dual (I + T)"
+            }
+          ]
+        },
+        {
+          "title": "IV · Rate modulation",
+          "rows": [
+            {
+              "label": "O",
+              "value": "None"
+            },
+            {
+              "label": "R",
+              "value": "Rate modulation (sensor-driven rate response)"
+            }
+          ]
+        },
+        {
+          "title": "V · Multisite pacing",
+          "rows": [
+            {
+              "label": "O",
+              "value": "None"
+            },
+            {
+              "label": "A",
+              "value": "Atrium"
+            },
+            {
+              "label": "V",
+              "value": "Ventricle"
+            },
+            {
+              "label": "D",
+              "value": "Dual (A + V)"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Examples",
+          "text": "VVI paces and senses the ventricle and is inhibited by a sensed beat. DDD paces and senses both chambers; a sensed atrial beat triggers ventricular pacing after the AV delay, and sensed beats inhibit output. VOO or DOO pace at a fixed rate and ignore intrinsic beats."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Bernstein AD, et al. The revised NASPE/BPEG generic code for antibradycardia, adaptive-rate, and multisite pacing. Pacing Clin Electrophysiol. 2002;25:260-264.",
+          "doi": "10.1046/j.1460-9592.2002.00260.x"
+        },
+        {
+          "citation": "Letter values as tabulated in: Pastore CA, et al. III SBC Guidelines on the analysis and issuance of electrocardiographic reports. Arq Bras Cardiol. 2016;107:392-402.",
+          "doi": "10.5935/abc.20160173"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "Bernstein 2002 abstract (positions IV and V) and the SBC 2016 table of letters (PMC5137383)",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "Some tables also list S (single chamber, A or V) for positions I and II, a manufacturer’s designation; not shown here."
+        ]
+      }
+    },
+    {
+      "id": "ar-stages",
+      "section": "echo",
+      "title": "Aortic regurgitation severity",
+      "subtitle": "2020 ACC/AHA chronic AR stages (Table 15)",
+      "summary": "Grade chronic AR by several Doppler measures together, then stage by symptoms and the LV. Chronic severe AR also needs evidence of LV dilation.",
+      "keywords": [
+        "aortic regurgitation",
+        "ar",
+        "ai",
+        "aortic insufficiency",
+        "vena contracta",
+        "regurgitant fraction",
+        "holodiastolic",
+        "lvesd"
+      ],
+      "grids": [
+        {
+          "title": "Severity at a glance",
+          "columns": [
+            "Mild",
+            "Moderate",
+            "Severe"
+          ],
+          "rows": [
+            {
+              "label": "Jet width, % of LVOT",
+              "values": [
+                "<25",
+                "25–64",
+                "≥65"
+              ]
+            },
+            {
+              "label": "Vena contracta, cm",
+              "values": [
+                "<0.3",
+                "0.3–0.6",
+                ">0.6"
+              ]
+            },
+            {
+              "label": "Regurgitant volume, mL",
+              "values": [
+                "<30",
+                "30–59",
+                "≥60"
+              ]
+            },
+            {
+              "label": "Regurgitant fraction",
+              "values": [
+                "<30%",
+                "30–49%",
+                "≥50%"
+              ]
+            },
+            {
+              "label": "ERO, cm²",
+              "values": [
+                "<0.10",
+                "0.10–0.29",
+                "≥0.3"
+              ]
+            },
+            {
+              "label": "Angiography grade",
+              "values": [
+                "1",
+                "2",
+                "3–4"
+              ]
+            },
+            {
+              "label": "Holodiastolic flow reversal, proximal abdominal aorta",
+              "values": [
+                "—",
+                "—",
+                "Present"
+              ]
+            }
+          ],
+          "note": "Not every measure will agree; grade by integrating them. VC, vena contracta; RVol, regurgitant volume; RF, regurgitant fraction."
+        }
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "Bicuspid or other congenital valve, aortic sclerosis, aortic root or sinus disease, rheumatic disease or prior endocarditis.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "None or trace AR"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Progressive",
+          "description": "Mild to moderate AR with normal LV systolic function and normal or mildly dilated LV.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Mild or moderate by the table above"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C1",
+          "name": "Asymptomatic severe, preserved LV",
+          "description": "Severe AR, no symptoms; LVEF >55% and mild to moderate LV dilation (LVESD <50 mm).",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe by the table above, with LV dilation"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C2",
+          "name": "Asymptomatic severe, LV dysfunction or severe dilation",
+          "description": "Severe AR, no symptoms; LVEF ≤55% or LVESD >50 mm (or indexed LVESD >25 mm/m²).",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe by the table above"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D",
+          "name": "Symptomatic severe",
+          "description": "Exertional dyspnoea, angina or heart failure; LVEF may be normal (>55%), mildly to moderately reduced (40–55%) or severely reduced (<40%); moderate to severe LV dilation.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe by the table above"
+              ],
+              "may": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "C1 versus C2 boundary",
+          "text": "The guideline gives C1 as LVESD <50 mm and C2 as LVESD >50 mm; a value of exactly 50 mm isn't assigned to either."
+        },
+        {
+          "title": "Exercise testing",
+          "text": "In asymptomatic severe AR, exercise testing is reasonable to confirm symptom status."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. J Am Coll Cardiol. 2021;77:e25-e197.",
+          "doi": "10.1016/j.jacc.2020.11.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2020 ACC/AHA valve guideline full text (JACC), Table 15 (Stages of chronic AR)",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "LVESD of exactly 50 mm falls between the C1 (<50) and C2 (>50) definitions; confirm how to present it."
+        ]
+      }
+    },
+    {
+      "id": "ms-stages",
+      "section": "echo",
+      "title": "Mitral stenosis severity",
+      "subtitle": "2020 ACC/AHA rheumatic MS stages (Table 16)",
+      "summary": "Severe rheumatic MS is a mitral valve area of 1.5 cm² or less (planimetry or pressure half-time ≥150 ms). Stage by symptoms.",
+      "keywords": [
+        "mitral stenosis",
+        "ms",
+        "rheumatic",
+        "pressure half-time",
+        "pht",
+        "mva",
+        "planimetry"
+      ],
+      "grids": [
+        {
+          "title": "Severity at a glance",
+          "columns": [
+            "Progressive (B)",
+            "Severe (C, D)"
+          ],
+          "rows": [
+            {
+              "label": "Valve area (MVA), cm²",
+              "values": [
+                ">1.5",
+                "≤1.5"
+              ]
+            },
+            {
+              "label": "Pressure half-time, ms",
+              "values": [
+                "<150",
+                "≥150"
+              ]
+            }
+          ],
+          "note": "The MVA by PHT calculator (220 / PHT) gives the area to compare."
+        }
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "Mild diastolic doming of the valve.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Normal transmitral flow velocity"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Progressive",
+          "description": "Rheumatic commissural fusion with diastolic doming; mild to moderate LA enlargement, normal resting pulmonary pressure.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "MVA >1.5 cm² (planimetry or PHT)",
+                "Pressure half-time <150 ms"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C",
+          "name": "Asymptomatic severe",
+          "description": "As B but severe; severe LA enlargement, PASP >50 mmHg; no symptoms.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "MVA ≤1.5 cm²",
+                "Pressure half-time ≥150 ms"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D",
+          "name": "Symptomatic severe",
+          "description": "As C, with reduced exercise tolerance or exertional dyspnoea.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "MVA ≤1.5 cm²",
+                "Pressure half-time ≥150 ms"
+              ],
+              "may": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Rheumatic MS only",
+          "text": "These stages describe rheumatic MS. Calcific (degenerative) MS from annular calcification is assessed differently."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. J Am Coll Cardiol. 2021;77:e25-e197.",
+          "doi": "10.1016/j.jacc.2020.11.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2020 ACC/AHA valve guideline full text (JACC), Table 16 (Stages of MS)",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": []
+      }
+    },
+    {
+      "id": "mr-primary-stages",
+      "section": "echo",
+      "title": "Primary MR severity",
+      "subtitle": "2020 ACC/AHA chronic primary MR stages (Table 17)",
+      "summary": "Primary (degenerative, rheumatic) MR: grade by integrating Doppler measures, then stage by symptoms, LVEF and LV end-systolic size.",
+      "keywords": [
+        "mitral regurgitation",
+        "mr",
+        "primary mr",
+        "degenerative",
+        "prolapse",
+        "flail",
+        "ero",
+        "vena contracta",
+        "lvesd"
+      ],
+      "grids": [
+        {
+          "title": "Severity at a glance",
+          "columns": [
+            "At risk (A)",
+            "Progressive (B)",
+            "Severe (C, D)"
+          ],
+          "rows": [
+            {
+              "label": "Colour jet",
+              "values": [
+                "None, or small central jet <20% of LA",
+                "Central jet 20–40% of LA, or late-systolic eccentric jet",
+                "Central jet >40% of LA, or holosystolic eccentric jet"
+              ]
+            },
+            {
+              "label": "Vena contracta, cm",
+              "values": [
+                "<0.3",
+                "<0.7",
+                "≥0.7"
+              ]
+            },
+            {
+              "label": "Regurgitant volume, mL",
+              "values": [
+                "—",
+                "<60",
+                "≥60"
+              ]
+            },
+            {
+              "label": "Regurgitant fraction",
+              "values": [
+                "—",
+                "<50%",
+                "≥50%"
+              ]
+            },
+            {
+              "label": "ERO, cm²",
+              "values": [
+                "—",
+                "<0.40",
+                "≥0.40"
+              ]
+            },
+            {
+              "label": "Angiography grade",
+              "values": [
+                "—",
+                "1+–2+",
+                "3+–4+"
+              ]
+            }
+          ],
+          "note": "Not all criteria will be present in each patient; grade by integrating them with data quality and other findings."
+        }
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "Mild prolapse with normal coaptation, or mild thickening and restriction.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "No jet or small central jet <20% of LA",
+                "VC <0.3 cm"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Progressive",
+          "description": "Moderate to severe prolapse with normal coaptation, rheumatic restriction, or prior endocarditis; mild LA enlargement, no LV enlargement.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Progressive row of the table above"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C1",
+          "name": "Asymptomatic severe, preserved LV",
+          "description": "Severe MR, no symptoms; LVEF >60% and LVESD <40 mm.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe row of the table above"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C2",
+          "name": "Asymptomatic severe, LV dysfunction",
+          "description": "Severe MR, no symptoms; LVEF ≤60% and/or LVESD ≥40 mm.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe row of the table above"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D",
+          "name": "Symptomatic severe",
+          "description": "Severe MR with reduced exercise tolerance or exertional dyspnoea; LA and LV enlargement, pulmonary hypertension present.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "Severe row of the table above"
+              ],
+              "may": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "citation": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. J Am Coll Cardiol. 2021;77:e25-e197.",
+          "doi": "10.1016/j.jacc.2020.11.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2020 ACC/AHA valve guideline full text (JACC), Table 17 (Stages of chronic primary MR)",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": []
+      }
+    },
+    {
+      "id": "mr-secondary-stages",
+      "section": "echo",
+      "title": "Secondary MR severity",
+      "subtitle": "2020 ACC/AHA secondary MR stages (Table 18)",
+      "summary": "Secondary (functional) MR from LV disease with normal leaflets. Severe is ERO ≥0.40 cm², regurgitant volume ≥60 mL or regurgitant fraction ≥50%.",
+      "keywords": [
+        "secondary mr",
+        "functional mr",
+        "ischaemic mr",
+        "ischemic mr",
+        "mitral regurgitation",
+        "tethering",
+        "ero"
+      ],
+      "grids": [
+        {
+          "title": "Severity at a glance",
+          "columns": [
+            "At risk (A)",
+            "Progressive (B)",
+            "Severe (C, D)"
+          ],
+          "rows": [
+            {
+              "label": "Colour jet",
+              "values": [
+                "None, or small central jet <20% of LA",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Vena contracta, cm",
+              "values": [
+                "<0.30",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "ERO, cm²",
+              "values": [
+                "—",
+                "<0.40",
+                "≥0.40"
+              ]
+            },
+            {
+              "label": "Regurgitant volume, mL",
+              "values": [
+                "—",
+                "<60",
+                "≥60"
+              ]
+            },
+            {
+              "label": "Regurgitant fraction",
+              "values": [
+                "—",
+                "<50%",
+                "≥50%"
+              ]
+            }
+          ],
+          "note": "2D PISA underestimates the true ERO in secondary MR (crescent-shaped convergence). Regurgitant volume may be lower in low-flow states."
+        }
+      ],
+      "stages": [
+        {
+          "code": "A",
+          "name": "At risk",
+          "description": "Normal leaflets, chords and annulus in CAD or cardiomyopathy; regional wall motion abnormalities or LV dilation.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "No jet or small central jet <20% of LA",
+                "VC <0.30 cm"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "B",
+          "name": "Progressive",
+          "description": "Mild leaflet tethering from wall motion abnormalities, or annular dilation with mild loss of coaptation.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "ERO <0.40 cm²",
+                "RVol <60 mL",
+                "RF <50%"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "C",
+          "name": "Asymptomatic severe",
+          "description": "Severe tethering or annular dilation with severe loss of coaptation; symptoms, if any, respond to revascularisation and medical therapy.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "ERO ≥0.40 cm²",
+                "RVol ≥60 mL",
+                "RF ≥50%"
+              ],
+              "may": []
+            }
+          ]
+        },
+        {
+          "code": "D",
+          "name": "Symptomatic severe",
+          "description": "As C, with heart failure symptoms from MR that persist after revascularisation and optimised medical therapy.",
+          "domains": [
+            {
+              "title": "Haemodynamics",
+              "typical": [
+                "ERO ≥0.40 cm²",
+                "RVol ≥60 mL",
+                "RF ≥50%"
+              ],
+              "may": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "citation": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. J Am Coll Cardiol. 2021;77:e25-e197.",
+          "doi": "10.1016/j.jacc.2020.11.018"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "2020 ACC/AHA valve guideline full text (JACC), Table 18 (Stages of secondary MR) and its footnotes",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": []
+      }
+    },
+    {
+      "id": "udmi-4",
+      "section": "ecg",
+      "title": "Universal definition of MI",
+      "subtitle": "Fourth universal definition (2018), types 1 to 5",
+      "summary": "Myocardial injury is a troponin above the 99th percentile upper reference limit (URL); it's acute if the values rise and/or fall. MI is acute injury with clinical evidence of ischaemia. The type says why it happened.",
+      "keywords": [
+        "universal definition",
+        "udmi",
+        "fourth universal",
+        "type 2 mi",
+        "type 1 mi",
+        "myocardial injury",
+        "troponin",
+        "99th percentile",
+        "type 4a",
+        "type 5",
+        "periprocedural mi"
+      ],
+      "criteriaSets": [
+        {
+          "title": "Type 1: atherothrombotic",
+          "rule": "A rise and/or fall of troponin with at least one value above the 99th percentile URL, plus at least 1 of:",
+          "items": [
+            {
+              "label": "a",
+              "title": "Symptoms of acute myocardial ischaemia",
+              "detail": ""
+            },
+            {
+              "label": "b",
+              "title": "New ischaemic ECG changes",
+              "detail": ""
+            },
+            {
+              "label": "c",
+              "title": "New pathological Q waves",
+              "detail": ""
+            },
+            {
+              "label": "d",
+              "title": "Imaging: new loss of viable myocardium or new regional wall motion abnormality in an ischaemic pattern",
+              "detail": ""
+            },
+            {
+              "label": "e",
+              "title": "Coronary thrombus on angiography (including intracoronary imaging) or at autopsy",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "title": "Type 2: supply–demand mismatch",
+          "rule": "A rise and/or fall of troponin with at least one value above the 99th percentile URL, evidence of an oxygen supply–demand imbalance not caused by acute atherothrombosis, plus at least 1 of:",
+          "items": [
+            {
+              "label": "a",
+              "title": "Symptoms of acute myocardial ischaemia",
+              "detail": ""
+            },
+            {
+              "label": "b",
+              "title": "New ischaemic ECG changes",
+              "detail": ""
+            },
+            {
+              "label": "c",
+              "title": "New pathological Q waves",
+              "detail": ""
+            },
+            {
+              "label": "d",
+              "title": "Imaging: new loss of viable myocardium or new regional wall motion abnormality in an ischaemic pattern",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "title": "Type 3: cardiac death",
+          "rule": "Death with symptoms suggesting ischaemia and presumed new ischaemic ECG changes or VF, before troponin can be drawn or can rise, or MI found at autopsy.",
+          "items": []
+        },
+        {
+          "title": "Type 4a: within 48 h of PCI",
+          "rule": "Troponin >5× the 99th percentile URL with a normal baseline. If the baseline is raised but stable (≤20% variation) or falling, it must rise >20% and still be >5× URL. Plus at least 1 of:",
+          "items": [
+            {
+              "label": "a",
+              "title": "New ischaemic ECG changes",
+              "detail": ""
+            },
+            {
+              "label": "b",
+              "title": "New pathological Q waves",
+              "detail": "New Q waves alone count even if troponin is rising but under 5× URL."
+            },
+            {
+              "label": "c",
+              "title": "Imaging: new loss of viable myocardium or new regional wall motion abnormality in an ischaemic pattern",
+              "detail": ""
+            },
+            {
+              "label": "d",
+              "title": "Angiographic flow-limiting complication",
+              "detail": "Dissection, occlusion of a major vessel or side branch, thrombus, lost collateral flow or distal embolisation."
+            }
+          ]
+        },
+        {
+          "title": "Type 4b and 4c: stent thrombosis and restenosis",
+          "rule": "4b: stent or scaffold thrombosis on angiography or autopsy, using the type 1 criteria; note its timing (acute 0–24 h, then subacute, late, very late). 4c: focal or diffuse restenosis, or a complex lesion, as the only angiographic explanation, using the type 1 criteria.",
+          "items": []
+        },
+        {
+          "title": "Type 5: within 48 h of CABG",
+          "rule": "Troponin >10× the 99th percentile URL with a normal baseline. If the baseline is raised but stable (≤20% variation) or falling, it must rise >20% and still be >10× URL. Plus at least 1 of:",
+          "items": [
+            {
+              "label": "a",
+              "title": "New pathological Q waves",
+              "detail": "New Q waves alone count even if troponin is rising but under 10× URL."
+            },
+            {
+              "label": "b",
+              "title": "New graft or new native coronary occlusion on angiography",
+              "detail": ""
+            },
+            {
+              "label": "c",
+              "title": "Imaging: new loss of viable myocardium or new regional wall motion abnormality in an ischaemic pattern",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "title": "Prior or silent MI",
+          "rule": "Any 1 of:",
+          "items": [
+            {
+              "label": "a",
+              "title": "Pathological Q waves, with or without symptoms, without a non-ischaemic cause",
+              "detail": ""
+            },
+            {
+              "label": "b",
+              "title": "Imaging: loss of viable myocardium in an ischaemic pattern",
+              "detail": ""
+            },
+            {
+              "label": "c",
+              "title": "Pathological findings of prior MI",
+              "detail": ""
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Injury without infarction",
+          "text": "A raised troponin without clinical evidence of ischaemia is myocardial injury (acute or chronic), not MI. The document's examples include ventricular tachyarrhythmia, heart failure, kidney disease, hypotension or shock, hypoxaemia and anaemia."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (2018). Circulation. 2018;138:e618-e651.",
+          "doi": "10.1161/CIR.0000000000000617"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "Fourth universal definition full text (Circulation), boxed criteria for myocardial injury, types 1–5 and prior MI, and sections 10–11",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "The stent thrombosis timing categories beyond 0–24 h (subacute, late, very late) are named here without their day ranges; add the ranges if you want them shown."
+        ]
+      }
+    },
+    {
+      "id": "duke-iscvid-2023",
+      "section": "echo",
+      "title": "Endocarditis: Duke-ISCVID 2023",
+      "subtitle": "Updated Duke criteria for infective endocarditis",
+      "summary": "Definite IE by pathology, or clinically with 2 major, 1 major + 3 minor, or 5 minor criteria. Possible IE: 1 major + 1 minor, or 3 minor.",
+      "keywords": [
+        "endocarditis",
+        "duke",
+        "iscvid",
+        "modified duke",
+        "ie",
+        "vegetation",
+        "blood cultures",
+        "pet"
+      ],
+      "criteriaSets": [
+        {
+          "title": "Classification",
+          "rule": "Count major and minor criteria below.",
+          "items": [
+            {
+              "label": "Definite",
+              "title": "Pathology: organisms or active endocarditis in a vegetation, cardiac tissue, explanted prosthesis or sewing ring, aortic graft (with valve involvement), CIED or arterial embolus",
+              "detail": "Or clinically: 2 major; 1 major + 3 minor; or 5 minor."
+            },
+            {
+              "label": "Possible",
+              "title": "1 major + 1 minor, or 3 minor",
+              "detail": ""
+            },
+            {
+              "label": "Rejected",
+              "title": "Firm alternative diagnosis; or no recurrence despite under 4 days of antibiotics; or no IE at surgery or autopsy after under 4 days of antibiotics; or not meeting possible IE",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "title": "Major criteria",
+          "rule": "Microbiological, imaging or surgical.",
+          "items": [
+            {
+              "label": "M1",
+              "title": "Typical organism in 2 or more separate blood culture sets",
+              "detail": "Typical: S. aureus, S. lugdunensis, E. faecalis, streptococci (except S. pneumoniae and S. pyogenes), Granulicatella, Abiotrophia, Gemella, HACEK. With intracardiac prosthetic material also: coagulase-negative staphylococci, C. striatum and C. jeikeium, S. marcescens, P. aeruginosa, C. acnes, non-tuberculous mycobacteria and Candida."
+            },
+            {
+              "label": "M2",
+              "title": "Non-typical organism in 3 or more separate blood culture sets",
+              "detail": ""
+            },
+            {
+              "label": "M3",
+              "title": "Positive PCR for Coxiella burnetii, Bartonella or Tropheryma whipplei from blood; Coxiella phase I IgG >1:800 or a single positive culture; or Bartonella IgG ≥1:800 by IFA",
+              "detail": ""
+            },
+            {
+              "label": "M4",
+              "title": "Echo or cardiac CT: vegetation, leaflet perforation or aneurysm, abscess, pseudoaneurysm or intracardiac fistula",
+              "detail": ""
+            },
+            {
+              "label": "M5",
+              "title": "Echo: significant new valvular regurgitation compared with previous imaging",
+              "detail": "Worsening of known regurgitation isn't enough."
+            },
+            {
+              "label": "M6",
+              "title": "New partial dehiscence of a prosthetic valve compared with previous imaging",
+              "detail": ""
+            },
+            {
+              "label": "M7",
+              "title": "[18F]FDG PET/CT: abnormal metabolic activity on a native or prosthetic valve, aortic graft (with valve involvement), device leads or other prosthetic material",
+              "detail": ""
+            },
+            {
+              "label": "M8",
+              "title": "Surgery: IE seen at direct inspection, without major imaging criteria or later histological or microbiological confirmation",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "title": "Minor criteria",
+          "rule": "",
+          "items": [
+            {
+              "label": "m1",
+              "title": "Predisposition",
+              "detail": "Prior IE, prosthetic valve, prior valve repair, congenital heart disease, more than mild regurgitation or stenosis of any cause, CIED, HOCM, injection drug use."
+            },
+            {
+              "label": "m2",
+              "title": "Fever: temperature above 38.0 °C",
+              "detail": ""
+            },
+            {
+              "label": "m3",
+              "title": "Vascular phenomena",
+              "detail": "Arterial emboli, septic pulmonary infarcts, cerebral or splenic abscess, mycotic aneurysm, intracranial haemorrhage, conjunctival haemorrhages, Janeway lesions, purulent purpura."
+            },
+            {
+              "label": "m4",
+              "title": "Immunological phenomena",
+              "detail": "Positive rheumatoid factor, Osler nodes, Roth spots, immune complex glomerulonephritis."
+            },
+            {
+              "label": "m5",
+              "title": "Microbiological evidence short of a major criterion",
+              "detail": "Positive blood cultures not meeting M1–M2, or a positive culture or nucleic acid test for a compatible organism from another sterile site."
+            },
+            {
+              "label": "m6",
+              "title": "PET/CT activity within 3 months of implanting a prosthetic valve, aortic graft, device leads or other prosthetic material",
+              "detail": ""
+            },
+            {
+              "label": "m7",
+              "title": "New regurgitant murmur on auscultation, if echo isn't available",
+              "detail": "A worsening or changed murmur isn't enough."
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Blood culture sets",
+          "text": "A set is one aerobic and one anaerobic bottle drawn together; it is positive if either bottle grows."
+        }
+      ],
+      "sources": [
+        {
+          "citation": "Fowler VG Jr, et al. The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endocarditis: updating the modified Duke criteria. Clin Infect Dis. 2023;77:518-526. Tables 1 and 2 (PMC10681650).",
+          "doi": "10.1093/cid/ciad271"
+        }
+      ],
+      "verification": {
+        "checkedAgainst": "Fowler 2023 full text (PMC), Table 1 (definitions), Table 2 (major and minor criteria) and its footnotes",
+        "checkedOn": "2026-12-04",
+        "ownerReviewed": false,
+        "openQuestions": [
+          "The table's footnotes define each imaging finding (vegetation, abscess, etc.) and list PET/CT exclusions; those definitions are summarised, not reproduced."
+        ]
+      }
+    }
+  ]
+}

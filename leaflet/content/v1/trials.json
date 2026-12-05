@@ -1,0 +1,1760 @@
+{
+  "trials": [
+    {
+      "id": "artesia",
+      "name": "ARTESIA",
+      "verdict": "Fewer strokes, more bleeding",
+      "tone": "mixed",
+      "journal": "N Engl J Med",
+      "year": 2024,
+      "citation": "Healey JS, et al. Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation. N Engl J Med. 2024;390(2):107-117.",
+      "doi": "10.1056/NEJMoa2310234",
+      "pmid": "37952132",
+      "meeting": "AHA 2023",
+      "meetingVerified": false,
+      "enrolled": 4012,
+      "topics": [
+        "AF"
+      ],
+      "question": "Apixaban vs aspirin for device-detected subclinical AF lasting 6 min to 24 h.",
+      "outcomes": [
+        {
+          "label": "Stroke or systemic embolism",
+          "value": "0.78 vs 1.24 %/yr · HR 0.63 (0.45–0.88)"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "1.71 vs 0.94 %/yr · HR 1.80 (1.26–2.57)"
+        }
+      ],
+      "recommendationIDs": [
+        "af.ahre24h",
+        "af.ahre5min"
+      ],
+      "relation": "topic",
+      "checkedOn": "2026-11-16",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": true
+    },
+    {
+      "id": "noah-afnet-6",
+      "name": "NOAH-AFNET 6",
+      "verdict": "No significant benefit",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2023,
+      "citation": "Kirchhof P, et al. Anticoagulation with Edoxaban in Patients with Atrial High-Rate Episodes. N Engl J Med. 2023;389(13):1167-1179.",
+      "doi": "10.1056/NEJMoa2303062",
+      "pmid": "37622677",
+      "meeting": "ESC 2023",
+      "meetingVerified": false,
+      "enrolled": 2536,
+      "topics": [
+        "AF"
+      ],
+      "question": "Edoxaban vs placebo for AHRE ≥6 min, age ≥65 with another stroke risk factor. Stopped early.",
+      "outcomes": [
+        {
+          "label": "CV death, stroke or embolism",
+          "value": "3.2 vs 4.0 %/yr · HR 0.81 (0.60–1.08)"
+        },
+        {
+          "label": "Death or major bleeding",
+          "value": "5.9 vs 4.5 %/yr · HR 1.31 (1.02–1.67)"
+        }
+      ],
+      "recommendationIDs": [
+        "af.ahre24h",
+        "af.ahre5min"
+      ],
+      "relation": "topic",
+      "checkedOn": "2026-11-16",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": true
+    },
+    {
+      "id": "laaos-iii",
+      "name": "LAAOS III",
+      "verdict": "Benefit",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2021,
+      "citation": "Whitlock RP, et al. Left Atrial Appendage Occlusion during Cardiac Surgery to Prevent Stroke. N Engl J Med. 2021;384:2081-2091.",
+      "doi": "10.1056/NEJMoa2101897",
+      "pmid": "33999547",
+      "meeting": "ACC 2021",
+      "meetingVerified": false,
+      "enrolled": 4770,
+      "topics": [
+        "AF",
+        "Surgery"
+      ],
+      "question": "Surgical LAA occlusion vs none during cardiac surgery, AF with CHA₂DS₂-VASc ≥2.",
+      "outcomes": [
+        {
+          "label": "Stroke or systemic embolism",
+          "value": "4.8% vs 7.0% · HR 0.67 (0.53–0.85)"
+        }
+      ],
+      "recommendationIDs": [
+        "af.surgicalLAA"
+      ],
+      "relation": "supports",
+      "checkedOn": "2026-11-16",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": true
+    },
+    {
+      "id": "consensus",
+      "name": "CONSENSUS",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 1987,
+      "citation": "CONSENSUS Trial Study Group. Effects of enalapril on mortality in severe congestive heart failure. N Engl J Med. 1987;316(23):1429-35.",
+      "doi": "10.1056/NEJM198706043162301",
+      "pmid": "2883575",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 253,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Enalapril vs placebo on top of usual therapy in severe (NYHA IV) heart failure.",
+      "outcomes": [
+        {
+          "label": "Death at 6 months",
+          "value": "26 vs 44% · 40% relative reduction"
+        },
+        {
+          "label": "Deaths by end of study",
+          "value": "50 vs 68 · 27% relative reduction"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "solvd",
+      "name": "SOLVD Treatment",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 1991,
+      "citation": "SOLVD Investigators. Effect of enalapril on survival in patients with reduced left ventricular ejection fractions and congestive heart failure. N Engl J Med. 1991;325(5):293-302.",
+      "doi": "10.1056/NEJM199108013250501",
+      "pmid": "2057034",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2569,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Enalapril vs placebo in symptomatic heart failure with reduced EF, mostly NYHA II–III. Mean follow-up 41 months.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "35.2 vs 39.7% · RRR 16% (5–26)"
+        },
+        {
+          "label": "Death from progressive HF",
+          "value": "209 vs 251 · RRR 22% (6–35)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "merit-hf",
+      "name": "MERIT-HF",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 1999,
+      "citation": "MERIT-HF Study Group. Effect of metoprolol CR/XL in chronic heart failure: Metoprolol CR/XL Randomised Intervention Trial in Congestive Heart Failure (MERIT-HF). Lancet. 1999;353(9169):2001-7.",
+      "doi": "10.1016/S0140-6736(99)04440-2",
+      "pmid": "10376614",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 3991,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Metoprolol CR/XL vs placebo in NYHA II–IV heart failure with EF ≤40%. Stopped early.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "7.2 vs 11.0 %/pt-yr · RR 0.66 (0.53–0.81)"
+        },
+        {
+          "label": "Sudden death",
+          "value": "79 vs 132 · RR 0.59 (0.45–0.78)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "cibis-ii",
+      "name": "CIBIS-II",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 1999,
+      "citation": "CIBIS-II Investigators and Committees. The Cardiac Insufficiency Bisoprolol Study II (CIBIS-II): a randomised trial. Lancet. 1999;353(9146):9-13.",
+      "doi": "10.1016/S0140-6736(98)11181-9",
+      "pmid": "10023943",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2647,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Bisoprolol vs placebo in NYHA III–IV heart failure with EF ≤35%. Stopped early.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "11.8 vs 17.3% · HR 0.66 (0.54–0.81)"
+        },
+        {
+          "label": "Sudden death",
+          "value": "3.6 vs 6.3% · HR 0.56 (0.39–0.80)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "copernicus",
+      "name": "COPERNICUS",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2001,
+      "citation": "Packer M, et al. Effect of carvedilol on survival in severe chronic heart failure. N Engl J Med. 2001;344(22):1651-8.",
+      "doi": "10.1056/NEJM200105313442201",
+      "pmid": "11386263",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2289,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Carvedilol vs placebo in severe heart failure (symptoms at rest or minimal exertion, EF <25%) in euvolaemic patients.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "130 vs 190 · 35% lower risk (19–48)"
+        },
+        {
+          "label": "Death or hospitalisation",
+          "value": "425 vs 507 · 24% lower risk (13–33)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "rales",
+      "name": "RALES",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 1999,
+      "citation": "Pitt B, et al. The effect of spironolactone on morbidity and mortality in patients with severe heart failure. Randomized Aldactone Evaluation Study Investigators. N Engl J Med. 1999;341(10):709-17.",
+      "doi": "10.1056/NEJM199909023411001",
+      "pmid": "10471456",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1663,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Spironolactone 25 mg vs placebo in severe heart failure with EF ≤35% on an ACE inhibitor and loop diuretic. Stopped early.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "35 vs 46% · RR 0.70 (0.60–0.82)"
+        },
+        {
+          "label": "HF hospitalisation",
+          "value": "RR 0.65 (0.54–0.77)"
+        },
+        {
+          "label": "Gynaecomastia or breast pain (men)",
+          "value": "10 vs 1%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "emphasis-hf",
+      "name": "EMPHASIS-HF",
+      "verdict": "Benefit in mild symptoms",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2011,
+      "citation": "Zannad F, et al. Eplerenone in patients with systolic heart failure and mild symptoms. N Engl J Med. 2011;364(1):11-21.",
+      "doi": "10.1056/NEJMoa1009492",
+      "pmid": "21073363",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2737,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Eplerenone vs placebo in NYHA II heart failure with EF ≤35%. Stopped early.",
+      "outcomes": [
+        {
+          "label": "CV death or HF hospitalisation",
+          "value": "18.3 vs 25.9% · HR 0.63 (0.54–0.74)"
+        },
+        {
+          "label": "Potassium >5.5 mmol/L",
+          "value": "11.8 vs 7.2%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "shift",
+      "name": "SHIFT",
+      "verdict": "Fewer HF admissions",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 2010,
+      "citation": "Swedberg K, et al. Ivabradine and outcomes in chronic heart failure (SHIFT): a randomised placebo-controlled study. Lancet. 2010;376(9744):875-85.",
+      "doi": "10.1016/S0140-6736(10)61198-1",
+      "pmid": "20801500",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 6558,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Ivabradine vs placebo in symptomatic heart failure with EF ≤35%, sinus rhythm and heart rate ≥70 bpm. Benefit driven mainly by fewer HF admissions.",
+      "outcomes": [
+        {
+          "label": "CV death or HF hospitalisation",
+          "value": "24 vs 29% · HR 0.82 (0.75–0.90)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "paradigm-hf",
+      "name": "PARADIGM-HF",
+      "verdict": "Beats enalapril",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2014,
+      "citation": "McMurray JJ, et al. Angiotensin-neprilysin inhibition versus enalapril in heart failure. N Engl J Med. 2014;371(11):993-1004.",
+      "doi": "10.1056/NEJMoa1409077",
+      "pmid": "25176015",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 8442,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Sacubitril/valsartan vs enalapril in NYHA II–IV heart failure with EF ≤40%. Stopped early for benefit.",
+      "outcomes": [
+        {
+          "label": "CV death or HF hospitalisation",
+          "value": "21.8 vs 26.5% · HR 0.80 (0.73–0.87)"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "HR 0.84 (0.76–0.93)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "dapa-hf",
+      "name": "DAPA-HF",
+      "verdict": "Benefit",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2019,
+      "citation": "McMurray JJV, et al. Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction. N Engl J Med. 2019;381(21):1995-2008.",
+      "doi": "10.1056/NEJMoa1911303",
+      "pmid": "31535829",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 4744,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Dapagliflozin 10 mg vs placebo in NYHA II–IV heart failure with EF ≤40%.",
+      "outcomes": [
+        {
+          "label": "Worsening HF or CV death",
+          "value": "16.3 vs 21.2% · HR 0.74 (0.65–0.85)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": true
+    },
+    {
+      "id": "emperor-reduced",
+      "name": "EMPEROR-Reduced",
+      "verdict": "Benefit",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2020,
+      "citation": "Packer M, et al. Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure. N Engl J Med. 2020;383(15):1413-1424.",
+      "doi": "10.1056/NEJMoa2022190",
+      "pmid": "32865377",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 3730,
+      "topics": [
+        "HFrEF"
+      ],
+      "question": "Empagliflozin 10 mg vs placebo in NYHA II–IV heart failure with EF ≤40%.",
+      "outcomes": [
+        {
+          "label": "CV death or HF hospitalisation",
+          "value": "19.4 vs 24.7% · HR 0.75 (0.65–0.86)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "emperor-preserved",
+      "name": "EMPEROR-Preserved",
+      "verdict": "Benefit with EF >40%",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2021,
+      "citation": "Anker SD, et al. Empagliflozin in Heart Failure with a Preserved Ejection Fraction. N Engl J Med. 2021;385(16):1451-1461.",
+      "doi": "10.1056/NEJMoa2107038",
+      "pmid": "34449189",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 5988,
+      "topics": [
+        "HFpEF"
+      ],
+      "question": "Empagliflozin 10 mg vs placebo in NYHA II–IV heart failure with EF >40%.",
+      "outcomes": [
+        {
+          "label": "CV death or HF hospitalisation",
+          "value": "13.8 vs 17.1% · HR 0.79 (0.69–0.90)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "deliver",
+      "name": "DELIVER",
+      "verdict": "Benefit with EF >40%",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2022,
+      "citation": "Solomon SD, et al. Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction. N Engl J Med. 2022;387(12):1089-1098.",
+      "doi": "10.1056/NEJMoa2206286",
+      "pmid": "36027570",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 6263,
+      "topics": [
+        "HFpEF"
+      ],
+      "question": "Dapagliflozin 10 mg vs placebo in heart failure with EF >40%.",
+      "outcomes": [
+        {
+          "label": "Worsening HF or CV death",
+          "value": "16.4 vs 19.5% · HR 0.82 (0.73–0.92)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "strong-hf",
+      "name": "STRONG-HF",
+      "verdict": "Fast up-titration helps",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 2022,
+      "citation": "Mebazaa A, et al. Safety, tolerability and efficacy of up-titration of guideline-directed medical therapies for acute heart failure (STRONG-HF): a multinational, open-label, randomised, trial. Lancet. 2022;400(10367):1938-1952.",
+      "doi": "10.1016/S0140-6736(22)02076-1",
+      "pmid": "36356631",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1078,
+      "topics": [
+        "Acute HF"
+      ],
+      "question": "Rapid up-titration of guideline drugs with close follow-up vs usual care after admission for acute heart failure. Stopped early.",
+      "outcomes": [
+        {
+          "label": "HF readmission or death by day 180",
+          "value": "15.2 vs 23.3% · RR 0.66 (0.50–0.86)"
+        },
+        {
+          "label": "Adverse events by day 90",
+          "value": "41 vs 29%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Heart failure",
+      "free": false
+    },
+    {
+      "id": "madit-ii",
+      "name": "MADIT-II",
+      "verdict": "ICD lowers mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2002,
+      "citation": "Moss AJ, et al. Prophylactic implantation of a defibrillator in patients with myocardial infarction and reduced ejection fraction. N Engl J Med. 2002;346(12):877-83.",
+      "doi": "10.1056/NEJMoa013474",
+      "pmid": "11907286",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1232,
+      "topics": [
+        "ICD"
+      ],
+      "question": "Prophylactic ICD vs conventional therapy after a prior MI with EF ≤30%, without EP testing.",
+      "outcomes": [
+        {
+          "label": "Death (mean 20 months)",
+          "value": "14.2 vs 19.8% · HR 0.69 (0.51–0.93)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Devices and EP",
+      "free": true
+    },
+    {
+      "id": "scd-heft",
+      "name": "SCD-HeFT",
+      "verdict": "ICD helps, amiodarone doesn't",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2005,
+      "citation": "Bardy GH, et al. Amiodarone or an implantable cardioverter-defibrillator for congestive heart failure. N Engl J Med. 2005;352(3):225-37.",
+      "doi": "10.1056/NEJMoa043399",
+      "pmid": "15659722",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2521,
+      "topics": [
+        "ICD"
+      ],
+      "question": "Single-lead ICD vs amiodarone vs placebo in NYHA II–III heart failure with EF ≤35%.",
+      "outcomes": [
+        {
+          "label": "Death, ICD vs placebo",
+          "value": "22 vs 29% · HR 0.77 (97.5% CI 0.62–0.96)"
+        },
+        {
+          "label": "Death, amiodarone vs placebo",
+          "value": "28 vs 29% · HR 1.06 (97.5% CI 0.86–1.30)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Devices and EP",
+      "free": false
+    },
+    {
+      "id": "companion",
+      "name": "COMPANION",
+      "verdict": "CRT helps; CRT-D saves lives",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2004,
+      "citation": "Bristow MR, et al. Cardiac-resynchronization therapy with or without an implantable defibrillator in advanced chronic heart failure. N Engl J Med. 2004;350(21):2140-50.",
+      "doi": "10.1056/NEJMoa032423",
+      "pmid": "15152059",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1520,
+      "topics": [
+        "CRT"
+      ],
+      "question": "CRT pacemaker or CRT defibrillator vs optimal drugs alone in NYHA III–IV heart failure with QRS ≥120 ms.",
+      "outcomes": [
+        {
+          "label": "Death or any hospitalisation",
+          "value": "CRT-P HR 0.81 · CRT-D HR 0.80"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "CRT-P −24% (P=0.059) · CRT-D −36% (P=0.003)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Devices and EP",
+      "free": false
+    },
+    {
+      "id": "care-hf",
+      "name": "CARE-HF",
+      "verdict": "CRT lowers mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2005,
+      "citation": "Cleland JG, et al. The effect of cardiac resynchronization on morbidity and mortality in heart failure. N Engl J Med. 2005;352(15):1539-49.",
+      "doi": "10.1056/NEJMoa050496",
+      "pmid": "15753115",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 813,
+      "topics": [
+        "CRT"
+      ],
+      "question": "CRT vs medical therapy alone in NYHA III–IV heart failure with LV systolic dysfunction and dyssynchrony.",
+      "outcomes": [
+        {
+          "label": "Death or major CV hospitalisation",
+          "value": "39 vs 55% · HR 0.63 (0.51–0.77)"
+        },
+        {
+          "label": "Death",
+          "value": "20 vs 30% · HR 0.64 (0.48–0.85)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Devices and EP",
+      "free": false
+    },
+    {
+      "id": "coapt",
+      "name": "COAPT",
+      "verdict": "Repair helps selected patients",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2018,
+      "citation": "Stone GW, et al. Transcatheter Mitral-Valve Repair in Patients with Heart Failure. N Engl J Med. 2018;379(24):2307-2318.",
+      "doi": "10.1056/NEJMoa1806640",
+      "pmid": "30280640",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 614,
+      "topics": [
+        "Mitral",
+        "HFrEF"
+      ],
+      "question": "Transcatheter edge-to-edge mitral repair plus maximal medical therapy vs medical therapy alone in symptomatic HF with moderate-to-severe or severe secondary MR.",
+      "outcomes": [
+        {
+          "label": "HF hospitalisation (24 months)",
+          "value": "35.8 vs 67.9 %/pt-yr · HR 0.53 (0.40–0.70)"
+        },
+        {
+          "label": "Death (24 months)",
+          "value": "29.1 vs 46.1% · HR 0.62 (0.46–0.82)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Valves",
+      "free": false
+    },
+    {
+      "id": "isis-2",
+      "name": "ISIS-2",
+      "verdict": "Aspirin and SK each save lives",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 1988,
+      "citation": "ISIS-2 Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. Lancet. 1988;2(8607):349-360.",
+      "doi": "10.1016/S0140-6736(88)92833-4",
+      "pmid": "2899772",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 17187,
+      "topics": [
+        "MI"
+      ],
+      "question": "IV streptokinase, aspirin, both or neither (2×2 factorial) within 24 h of suspected MI.",
+      "outcomes": [
+        {
+          "label": "5-week vascular death, SK vs placebo",
+          "value": "9.2 vs 12.0%"
+        },
+        {
+          "label": "Aspirin vs placebo",
+          "value": "9.4 vs 11.8%"
+        },
+        {
+          "label": "Both vs neither",
+          "value": "8.0 vs 13.2%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "cure",
+      "name": "CURE",
+      "verdict": "Benefit, more bleeding",
+      "tone": "mixed",
+      "journal": "N Engl J Med",
+      "year": 2001,
+      "citation": "Yusuf S, et al. Effects of clopidogrel in addition to aspirin in patients with acute coronary syndromes without ST-segment elevation. N Engl J Med. 2001;345(7):494-502.",
+      "doi": "10.1056/NEJMoa010746",
+      "pmid": "11519503",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 12562,
+      "topics": [
+        "ACS"
+      ],
+      "question": "Clopidogrel (300 mg load, then 75 mg daily) vs placebo on top of aspirin for 3–12 months in NSTE-ACS.",
+      "outcomes": [
+        {
+          "label": "CV death, MI or stroke",
+          "value": "9.3 vs 11.4% · RR 0.80 (0.72–0.90)"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "3.7 vs 2.7% · RR 1.38"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "triton-timi-38",
+      "name": "TRITON-TIMI 38",
+      "verdict": "Fewer events, more bleeding",
+      "tone": "mixed",
+      "journal": "N Engl J Med",
+      "year": 2007,
+      "citation": "Wiviott SD, et al. Prasugrel versus clopidogrel in patients with acute coronary syndromes. N Engl J Med. 2007;357(20):2001-15.",
+      "doi": "10.1056/NEJMoa0706482",
+      "pmid": "17982182",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 13608,
+      "topics": [
+        "ACS"
+      ],
+      "question": "Prasugrel vs clopidogrel in moderate-to-high-risk ACS with planned PCI.",
+      "outcomes": [
+        {
+          "label": "CV death, MI or stroke",
+          "value": "9.9 vs 12.1% · HR 0.81 (0.73–0.90)"
+        },
+        {
+          "label": "Stent thrombosis",
+          "value": "1.1 vs 2.4%"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "2.4 vs 1.8% · HR 1.32 (1.03–1.68)"
+        },
+        {
+          "label": "Fatal bleeding",
+          "value": "0.4 vs 0.1%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "plato",
+      "name": "PLATO",
+      "verdict": "Beats clopidogrel",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2009,
+      "citation": "Wallentin L, et al. Ticagrelor versus clopidogrel in patients with acute coronary syndromes. N Engl J Med. 2009;361(11):1045-57.",
+      "doi": "10.1056/NEJMoa0904327",
+      "pmid": "19717846",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 18624,
+      "topics": [
+        "ACS"
+      ],
+      "question": "Ticagrelor vs clopidogrel in ACS with or without ST elevation.",
+      "outcomes": [
+        {
+          "label": "Vascular death, MI or stroke (12 months)",
+          "value": "9.8 vs 11.7% · HR 0.84 (0.77–0.92)"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "4.5 vs 5.9%"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "11.6 vs 11.2% (P=0.43)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "courage",
+      "name": "COURAGE",
+      "verdict": "No fewer deaths or MIs",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2007,
+      "citation": "Boden WE, et al. Optimal medical therapy with or without PCI for stable coronary disease. N Engl J Med. 2007;356(15):1503-16.",
+      "doi": "10.1056/NEJMoa070829",
+      "pmid": "17387127",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2287,
+      "topics": [
+        "Stable CAD"
+      ],
+      "question": "PCI plus optimal medical therapy vs optimal medical therapy alone in stable coronary disease with objective ischaemia.",
+      "outcomes": [
+        {
+          "label": "Death or MI (median 4.6 years)",
+          "value": "19.0 vs 18.5% · HR 1.05 (0.87–1.27)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "ischemia",
+      "name": "ISCHEMIA",
+      "verdict": "No fewer events",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2020,
+      "citation": "Maron DJ, et al. Initial Invasive or Conservative Strategy for Stable Coronary Disease. N Engl J Med. 2020;382(15):1395-1407.",
+      "doi": "10.1056/NEJMoa1915922",
+      "pmid": "32227755",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 5179,
+      "topics": [
+        "Stable CAD"
+      ],
+      "question": "Routine invasive strategy vs initial conservative strategy in stable coronary disease with moderate or severe ischaemia.",
+      "outcomes": [
+        {
+          "label": "Primary composite at 5 years",
+          "value": "16.4 vs 18.2% · difference −1.8 (−4.7 to 1.0)"
+        },
+        {
+          "label": "Primary composite at 6 months",
+          "value": "5.3 vs 3.4%"
+        },
+        {
+          "label": "Deaths",
+          "value": "145 vs 144 · HR 1.05 (0.83–1.32)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": true
+    },
+    {
+      "id": "complete",
+      "name": "COMPLETE",
+      "verdict": "Complete PCI is better",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2019,
+      "citation": "Mehta SR, et al. Complete Revascularization with Multivessel PCI for Myocardial Infarction. N Engl J Med. 2019;381(15):1411-1421.",
+      "doi": "10.1056/NEJMoa1907775",
+      "pmid": "31475795",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 4041,
+      "topics": [
+        "STEMI"
+      ],
+      "question": "PCI of significant non-culprit lesions vs culprit-only PCI in STEMI with multivessel disease, after successful culprit PCI.",
+      "outcomes": [
+        {
+          "label": "CV death or MI",
+          "value": "7.8 vs 10.5% · HR 0.74 (0.60–0.91)"
+        },
+        {
+          "label": "Adding ischaemia-driven revascularisation",
+          "value": "8.9 vs 16.7% · HR 0.51 (0.43–0.61)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "stich",
+      "name": "STICH",
+      "verdict": "No significant mortality gain",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2011,
+      "citation": "Velazquez EJ, et al. Coronary-artery bypass surgery in patients with left ventricular dysfunction. N Engl J Med. 2011;364(17):1607-16.",
+      "doi": "10.1056/NEJMoa1100356",
+      "pmid": "21463150",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1212,
+      "topics": [
+        "Ischaemic cardiomyopathy"
+      ],
+      "question": "CABG plus medical therapy vs medical therapy alone in coronary disease with EF ≤35%. Median follow-up 56 months.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "36 vs 41% · HR 0.86 (0.72–1.04)"
+        },
+        {
+          "label": "CV death",
+          "value": "28 vs 33% · HR 0.81 (0.66–1.00)"
+        },
+        {
+          "label": "Death or CV hospitalisation",
+          "value": "58 vs 68% · HR 0.74 (0.64–0.85)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "revived-bcis2",
+      "name": "REVIVED-BCIS2",
+      "verdict": "PCI adds no benefit",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2022,
+      "citation": "Perera D, et al. Percutaneous Revascularization for Ischemic Left Ventricular Dysfunction. N Engl J Med. 2022;387(15):1351-1360.",
+      "doi": "10.1056/NEJMoa2206606",
+      "pmid": "36027563",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 700,
+      "topics": [
+        "Ischaemic cardiomyopathy"
+      ],
+      "question": "PCI plus optimal medical therapy vs medical therapy alone in ischaemic LV dysfunction (EF ≤35%) with viable myocardium.",
+      "outcomes": [
+        {
+          "label": "Death or HF hospitalisation (median 41 months)",
+          "value": "37.2 vs 38.0% · HR 0.99 (0.78–1.27)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Coronary disease",
+      "free": false
+    },
+    {
+      "id": "shock",
+      "name": "SHOCK",
+      "verdict": "Survival benefit by 6 months",
+      "tone": "mixed",
+      "journal": "N Engl J Med",
+      "year": 1999,
+      "citation": "Hochman JS, et al. Early revascularization in acute myocardial infarction complicated by cardiogenic shock. N Engl J Med. 1999;341(9):625-34.",
+      "doi": "10.1056/NEJM199908263410901",
+      "pmid": "10460813",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 302,
+      "topics": [
+        "Cardiogenic shock"
+      ],
+      "question": "Emergency revascularisation (PCI or CABG) vs initial medical stabilisation in MI with cardiogenic shock.",
+      "outcomes": [
+        {
+          "label": "Death at 30 days",
+          "value": "46.7 vs 56.0% · P=0.11"
+        },
+        {
+          "label": "Death at 6 months",
+          "value": "50.3 vs 63.1% · P=0.027"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Shock",
+      "free": false
+    },
+    {
+      "id": "iabp-shock-ii",
+      "name": "IABP-SHOCK II",
+      "verdict": "No benefit",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2012,
+      "citation": "Thiele H, et al. Intraaortic balloon support for myocardial infarction with cardiogenic shock. N Engl J Med. 2012;367(14):1287-96.",
+      "doi": "10.1056/NEJMoa1208410",
+      "pmid": "22920912",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 600,
+      "topics": [
+        "Cardiogenic shock"
+      ],
+      "question": "Intra-aortic balloon pump vs no IABP in MI with cardiogenic shock and planned early revascularisation.",
+      "outcomes": [
+        {
+          "label": "Death at 30 days",
+          "value": "39.7 vs 41.3% · RR 0.96 (0.79–1.17)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Shock",
+      "free": true
+    },
+    {
+      "id": "culprit-shock",
+      "name": "CULPRIT-SHOCK",
+      "verdict": "Culprit-only PCI is better",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2017,
+      "citation": "Thiele H, et al. PCI Strategies in Patients with Acute Myocardial Infarction and Cardiogenic Shock. N Engl J Med. 2017;377(25):2419-2432.",
+      "doi": "10.1056/NEJMoa1710261",
+      "pmid": "29083953",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 706,
+      "topics": [
+        "Cardiogenic shock"
+      ],
+      "question": "Culprit-lesion-only PCI (non-culprit lesions staged later if needed) vs immediate multivessel PCI in MI with cardiogenic shock.",
+      "outcomes": [
+        {
+          "label": "Death or renal replacement at 30 days",
+          "value": "45.9 vs 55.4% · RR 0.83 (0.71–0.96)"
+        },
+        {
+          "label": "Death at 30 days",
+          "value": "RR 0.84 (0.72–0.98)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Shock",
+      "free": false
+    },
+    {
+      "id": "danger-shock",
+      "name": "DanGer Shock",
+      "verdict": "Fewer deaths, more harm",
+      "tone": "mixed",
+      "journal": "N Engl J Med",
+      "year": 2024,
+      "citation": "Møller JE, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. N Engl J Med. 2024;390(15):1382-1393.",
+      "doi": "10.1056/NEJMoa2312572",
+      "pmid": "38587239",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 360,
+      "topics": [
+        "Cardiogenic shock"
+      ],
+      "question": "Microaxial flow pump (Impella CP) plus standard care vs standard care alone in STEMI with cardiogenic shock.",
+      "outcomes": [
+        {
+          "label": "Death at 180 days",
+          "value": "45.8 vs 58.5% · HR 0.74 (0.55–0.99)"
+        },
+        {
+          "label": "Safety composite",
+          "value": "24.0 vs 6.2% · RR 4.74 (2.36–9.55)"
+        },
+        {
+          "label": "Renal replacement therapy",
+          "value": "41.9 vs 26.7%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Shock",
+      "free": false
+    },
+    {
+      "id": "4s",
+      "name": "4S",
+      "verdict": "Statin lowers mortality",
+      "tone": "positive",
+      "journal": "Lancet",
+      "year": 1994,
+      "citation": "Scandinavian Simvastatin Survival Study Group. Randomised trial of cholesterol lowering in 4444 patients with coronary heart disease: the Scandinavian Simvastatin Survival Study (4S). Lancet. 1994;344(8934):1383-9.",
+      "doi": "10.1016/S0140-6736(94)90566-5",
+      "pmid": "7968073",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 4444,
+      "topics": [
+        "Lipids"
+      ],
+      "question": "Simvastatin vs placebo in coronary disease (angina or prior MI) with cholesterol 5.5–8.0 mmol/L. Median follow-up 5.4 years.",
+      "outcomes": [
+        {
+          "label": "Death",
+          "value": "8 vs 12% · RR 0.70 (0.58–0.85)"
+        },
+        {
+          "label": "Major coronary events",
+          "value": "19 vs 28% · RR 0.66 (0.59–0.75)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Lipids and prevention",
+      "free": false
+    },
+    {
+      "id": "jupiter",
+      "name": "JUPITER",
+      "verdict": "Benefit with raised CRP",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2008,
+      "citation": "Ridker PM, et al. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein. N Engl J Med. 2008;359(21):2195-207.",
+      "doi": "10.1056/NEJMoa0807646",
+      "pmid": "18997196",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 17802,
+      "topics": [
+        "Lipids",
+        "Prevention"
+      ],
+      "question": "Rosuvastatin 20 mg vs placebo in people with LDL <130 mg/dL and hsCRP ≥2 mg/L. Stopped early.",
+      "outcomes": [
+        {
+          "label": "Primary composite",
+          "value": "0.77 vs 1.36 per 100 pt-yr · HR 0.56 (0.46–0.69)"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "HR 0.80 (0.67–0.97)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Lipids and prevention",
+      "free": false
+    },
+    {
+      "id": "improve-it",
+      "name": "IMPROVE-IT",
+      "verdict": "Modest benefit",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2015,
+      "citation": "Cannon CP, et al. Ezetimibe Added to Statin Therapy after Acute Coronary Syndromes. N Engl J Med. 2015;372(25):2387-97.",
+      "doi": "10.1056/NEJMoa1410489",
+      "pmid": "26039521",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 18144,
+      "topics": [
+        "Lipids",
+        "ACS"
+      ],
+      "question": "Simvastatin plus ezetimibe vs simvastatin alone after ACS. Median follow-up 6 years.",
+      "outcomes": [
+        {
+          "label": "Primary composite at 7 years",
+          "value": "32.7 vs 34.7% · HR 0.936 (0.89–0.99)"
+        },
+        {
+          "label": "LDL on treatment",
+          "value": "53.7 vs 69.5 mg/dL"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Lipids and prevention",
+      "free": true
+    },
+    {
+      "id": "fourier",
+      "name": "FOURIER",
+      "verdict": "Fewer events",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2017,
+      "citation": "Sabatine MS, et al. Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease. N Engl J Med. 2017;376(18):1713-1722.",
+      "doi": "10.1056/NEJMoa1615664",
+      "pmid": "28304224",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 27564,
+      "topics": [
+        "Lipids"
+      ],
+      "question": "Evolocumab vs placebo on top of a statin in ASCVD with LDL ≥70 mg/dL.",
+      "outcomes": [
+        {
+          "label": "Primary composite",
+          "value": "9.8 vs 11.3% · HR 0.85 (0.79–0.92)"
+        },
+        {
+          "label": "CV death, MI or stroke",
+          "value": "5.9 vs 7.4% · HR 0.80 (0.73–0.88)"
+        },
+        {
+          "label": "LDL at 48 weeks",
+          "value": "Median 30 mg/dL (−59%)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Lipids and prevention",
+      "free": false
+    },
+    {
+      "id": "odyssey-outcomes",
+      "name": "ODYSSEY OUTCOMES",
+      "verdict": "Fewer events after ACS",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2018,
+      "citation": "Schwartz GG, et al. Alirocumab and Cardiovascular Outcomes after Acute Coronary Syndrome. N Engl J Med. 2018;379(22):2097-2107.",
+      "doi": "10.1056/NEJMoa1801174",
+      "pmid": "30403574",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 18924,
+      "topics": [
+        "Lipids",
+        "ACS"
+      ],
+      "question": "Alirocumab vs placebo on high-intensity statin, 1–12 months after ACS.",
+      "outcomes": [
+        {
+          "label": "Primary composite",
+          "value": "9.5 vs 11.1% · HR 0.85 (0.78–0.93)"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "3.5 vs 4.1% · HR 0.85 (0.73–0.98)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Lipids and prevention",
+      "free": false
+    },
+    {
+      "id": "sprint",
+      "name": "SPRINT",
+      "verdict": "Lower target, fewer events",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2015,
+      "citation": "SPRINT Research Group. A Randomized Trial of Intensive versus Standard Blood-Pressure Control. N Engl J Med. 2015;373(22):2103-16.",
+      "doi": "10.1056/NEJMoa1511939",
+      "pmid": "26551272",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 9361,
+      "topics": [
+        "Hypertension"
+      ],
+      "question": "Systolic target <120 vs <140 mmHg in adults at high CV risk without diabetes. Stopped early.",
+      "outcomes": [
+        {
+          "label": "Primary composite",
+          "value": "1.65 vs 2.19 %/yr · HR 0.75 (0.64–0.89)"
+        },
+        {
+          "label": "Death from any cause",
+          "value": "HR 0.73 (0.60–0.90)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Hypertension",
+      "free": true
+    },
+    {
+      "id": "affirm",
+      "name": "AFFIRM",
+      "verdict": "No survival advantage",
+      "tone": "neutral",
+      "journal": "N Engl J Med",
+      "year": 2002,
+      "citation": "Wyse DG, et al. A comparison of rate control and rhythm control in patients with atrial fibrillation. N Engl J Med. 2002;347(23):1825-33.",
+      "doi": "10.1056/NEJMoa021328",
+      "pmid": "12466506",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 4060,
+      "topics": [
+        "AF"
+      ],
+      "question": "Rhythm control vs rate control in AF with a high risk of stroke or death.",
+      "outcomes": [
+        {
+          "label": "Death at 5 years",
+          "value": "23.8 vs 21.3% · HR 1.15 (0.99–1.34)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "re-ly",
+      "name": "RE-LY",
+      "verdict": "Dabigatran 150 beats warfarin",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2009,
+      "citation": "Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation. N Engl J Med. 2009;361(12):1139-51.",
+      "doi": "10.1056/NEJMoa0905561",
+      "pmid": "19717844",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 18113,
+      "topics": [
+        "AF"
+      ],
+      "question": "Dabigatran 110 or 150 mg twice daily vs warfarin in AF with stroke risk.",
+      "outcomes": [
+        {
+          "label": "Stroke or embolism, 150 mg",
+          "value": "1.11 vs 1.69 %/yr · RR 0.66 (0.53–0.82)"
+        },
+        {
+          "label": "Stroke or embolism, 110 mg",
+          "value": "1.53 vs 1.69 %/yr · RR 0.91 (0.74–1.11)"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "150 mg 3.11 · 110 mg 2.71 · warfarin 3.36 %/yr"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "rocket-af",
+      "name": "ROCKET AF",
+      "verdict": "Non-inferior to warfarin",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2011,
+      "citation": "Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation. N Engl J Med. 2011;365(10):883-91.",
+      "doi": "10.1056/NEJMoa1009638",
+      "pmid": "21830957",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 14264,
+      "topics": [
+        "AF"
+      ],
+      "question": "Rivaroxaban 20 mg daily vs warfarin in non-valvular AF at increased stroke risk.",
+      "outcomes": [
+        {
+          "label": "Stroke or embolism (per protocol)",
+          "value": "1.7 vs 2.2 %/yr · HR 0.79 (0.66–0.96)"
+        },
+        {
+          "label": "Intracranial haemorrhage",
+          "value": "0.5 vs 0.7%"
+        },
+        {
+          "label": "Major or relevant bleeding",
+          "value": "14.9 vs 14.5 %/yr"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "aristotle",
+      "name": "ARISTOTLE",
+      "verdict": "Fewer strokes, less bleeding",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2011,
+      "citation": "Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation. N Engl J Med. 2011;365(11):981-92.",
+      "doi": "10.1056/NEJMoa1107039",
+      "pmid": "21870978",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 18201,
+      "topics": [
+        "AF"
+      ],
+      "question": "Apixaban 5 mg twice daily vs warfarin in AF with at least one more stroke risk factor.",
+      "outcomes": [
+        {
+          "label": "Stroke or embolism",
+          "value": "1.27 vs 1.60 %/yr · HR 0.79 (0.66–0.95)"
+        },
+        {
+          "label": "Major bleeding",
+          "value": "2.13 vs 3.09 %/yr · HR 0.69 (0.60–0.80)"
+        },
+        {
+          "label": "Death",
+          "value": "3.52 vs 3.94 %/yr · HR 0.89 (0.80–0.99)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": true
+    },
+    {
+      "id": "engage-af",
+      "name": "ENGAGE AF-TIMI 48",
+      "verdict": "Non-inferior, less bleeding",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2013,
+      "citation": "Giugliano RP, et al. Edoxaban versus warfarin in patients with atrial fibrillation. N Engl J Med. 2013;369(22):2093-104.",
+      "doi": "10.1056/NEJMoa1310907",
+      "pmid": "24251359",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 21105,
+      "topics": [
+        "AF"
+      ],
+      "question": "Edoxaban high- or low-dose once daily vs warfarin in moderate-to-high-risk AF.",
+      "outcomes": [
+        {
+          "label": "Stroke or embolism, high dose",
+          "value": "1.18 vs 1.50 %/yr · HR 0.79 (97.5% CI 0.63–0.99)"
+        },
+        {
+          "label": "Major bleeding, high dose",
+          "value": "2.75 vs 3.43 %/yr · HR 0.80 (0.71–0.91)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "castle-af",
+      "name": "CASTLE-AF",
+      "verdict": "Fewer deaths and admissions",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2018,
+      "citation": "Marrouche NF, et al. Catheter Ablation for Atrial Fibrillation with Heart Failure. N Engl J Med. 2018;378(5):417-427.",
+      "doi": "10.1056/NEJMoa1707855",
+      "pmid": "29385358",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 363,
+      "topics": [
+        "AF",
+        "HFrEF"
+      ],
+      "question": "Catheter ablation vs drugs (rate or rhythm control) in AF with heart failure, EF ≤35% and an ICD.",
+      "outcomes": [
+        {
+          "label": "Death or HF hospitalisation",
+          "value": "28.5 vs 44.6% · HR 0.62 (0.43–0.87)"
+        },
+        {
+          "label": "Death",
+          "value": "13.4 vs 25.0% · HR 0.53 (0.32–0.86)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "east-afnet-4",
+      "name": "EAST-AFNET 4",
+      "verdict": "Early rhythm control helps",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2020,
+      "citation": "Kirchhof P, et al. Early Rhythm-Control Therapy in Patients with Atrial Fibrillation. N Engl J Med. 2020;383(14):1305-1316.",
+      "doi": "10.1056/NEJMoa2019422",
+      "pmid": "32865375",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 2789,
+      "topics": [
+        "AF"
+      ],
+      "question": "Early rhythm control (drugs or ablation) vs usual care within a year of AF diagnosis, in patients with CV conditions. Stopped early.",
+      "outcomes": [
+        {
+          "label": "CV death, stroke, HF or ACS admission",
+          "value": "3.9 vs 5.0 per 100 pt-yr · HR 0.79 (96% CI 0.66–0.94)"
+        },
+        {
+          "label": "Serious rhythm-control adverse events",
+          "value": "4.9 vs 1.4%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Atrial fibrillation",
+      "free": false
+    },
+    {
+      "id": "partner",
+      "name": "PARTNER (cohort B)",
+      "verdict": "Lower mortality",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2010,
+      "citation": "Leon MB, et al. Transcatheter aortic-valve implantation for aortic stenosis in patients who cannot undergo surgery. N Engl J Med. 2010;363(17):1597-607.",
+      "doi": "10.1056/NEJMoa1008232",
+      "pmid": "20961243",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 358,
+      "topics": [
+        "Aortic stenosis"
+      ],
+      "question": "Transfemoral TAVI vs standard therapy (including balloon valvuloplasty) in severe aortic stenosis not suitable for surgery.",
+      "outcomes": [
+        {
+          "label": "Death at 1 year",
+          "value": "30.7 vs 50.7% · HR 0.55 (0.40–0.74)"
+        },
+        {
+          "label": "Major stroke at 30 days",
+          "value": "5.0 vs 1.1%"
+        },
+        {
+          "label": "Major vascular complications",
+          "value": "16.2 vs 1.1%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Valves",
+      "free": false
+    },
+    {
+      "id": "partner-3",
+      "name": "PARTNER 3",
+      "verdict": "TAVR beats surgery at low risk",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2019,
+      "citation": "Mack MJ, et al. Transcatheter Aortic-Valve Replacement with a Balloon-Expandable Valve in Low-Risk Patients. N Engl J Med. 2019;380(18):1695-1705.",
+      "doi": "10.1056/NEJMoa1814052",
+      "pmid": "30883058",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1000,
+      "topics": [
+        "Aortic stenosis"
+      ],
+      "question": "Balloon-expandable TAVR vs surgery in severe aortic stenosis at low surgical risk (mean STS 1.9%).",
+      "outcomes": [
+        {
+          "label": "Death, stroke or rehospitalisation at 1 year",
+          "value": "8.5 vs 15.1% · HR 0.54 (0.37–0.79)"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Valves",
+      "free": true
+    },
+    {
+      "id": "evolut-low-risk",
+      "name": "Evolut Low Risk",
+      "verdict": "Non-inferior to surgery",
+      "tone": "positive",
+      "journal": "N Engl J Med",
+      "year": 2019,
+      "citation": "Popma JJ, et al. Transcatheter Aortic-Valve Replacement with a Self-Expanding Valve in Low-Risk Patients. N Engl J Med. 2019;380(18):1706-1715.",
+      "doi": "10.1056/NEJMoa1816885",
+      "pmid": "30883053",
+      "meeting": null,
+      "meetingVerified": false,
+      "enrolled": 1468,
+      "topics": [
+        "Aortic stenosis"
+      ],
+      "question": "Self-expanding TAVR vs surgery in severe aortic stenosis at low surgical risk.",
+      "outcomes": [
+        {
+          "label": "Death or disabling stroke at 24 months",
+          "value": "5.3 vs 6.7% · non-inferior"
+        },
+        {
+          "label": "Pacemaker at 30 days",
+          "value": "17.4 vs 6.1%"
+        },
+        {
+          "label": "New AF at 30 days",
+          "value": "7.7 vs 35.4%"
+        }
+      ],
+      "recommendationIDs": [],
+      "relation": "landmark",
+      "checkedOn": "2026-12-04",
+      "ownerReviewed": false,
+      "area": "Valves",
+      "free": false
+    }
+  ]
+}
