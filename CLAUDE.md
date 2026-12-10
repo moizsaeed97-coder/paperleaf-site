@@ -14,6 +14,7 @@ Public site for Paperleaf, the publisher brand for all of the owner's iOS apps (
 - `/rankwise/privacy.html`, `/rankwise/support.html`: Rankwise's App Store privacy and support URLs.
 - `/acorn/index.html` (landing page with screenshots), `/acorn/privacy.html`, `/acorn/support.html`: Acorn's pages. The app's paywall links to `/acorn/privacy.html`. Landing-page styles are `.hero` and `.shots` in `style.css`.
 - `/leaflet/privacy.html`, `/leaflet/support.html`: Leaflet's App Store privacy and support URLs; the app's paywall links to the privacy page and Settings → Help to the support page.
+- `/hoku/privacy.html`, `/hoku/support.html`: Hoku's App Store privacy and support URLs (live 2026-12-09). No card on `index.html` until Hoku is on the App Store.
 - `/leaflet/content/v1/`: Leaflet's signed content feed (`manifest.json`, `manifest.sig` and the content JSON files). The app checks it once a day. Never edit these files by hand: the signature would break and phones would ignore the update. Regenerate them in the Leaflet repo with `swift Tools/PublishContent.swift publish`, then copy `build/content-publish/v1/*` here, commit and push.
 - A new app gets its own folder plus a card on `index.html`. Change the "Coming soon" pill to its App Store link once it's live.
 
