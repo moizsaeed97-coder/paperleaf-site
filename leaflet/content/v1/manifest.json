@@ -14,7 +14,7 @@
     },
     {
       "name" : "pearls.json",
-      "sha256" : "456ed29373c7e52f945d6bcbd5bd4b63fddb965847de1a1db9cec164e715e819"
+      "sha256" : "b37f8a014e3d29eaf70be225c6dcbf4164da66f6050307f60d95c7370ea74d12"
     },
     {
       "name" : "reference.json",
@@ -26,10 +26,10 @@
     }
   ],
   "minAppVersion" : "0.1",
-  "published" : "2026-12-05",
+  "published" : "2026-12-13",
   "topics" : [
     "af-2023",
     "hfref-2022"
   ],
-  "version" : 2
+  "version" : 3
 }
