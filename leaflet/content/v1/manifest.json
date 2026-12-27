@@ -14,7 +14,7 @@
     },
     {
       "name" : "pearls.json",
-      "sha256" : "b37f8a014e3d29eaf70be225c6dcbf4164da66f6050307f60d95c7370ea74d12"
+      "sha256" : "c96b788f579384b454f80d68aa8bde775b21880cea461cf14121558a957209dc"
     },
     {
       "name" : "reference.json",
@@ -22,14 +22,14 @@
     },
     {
       "name" : "trials.json",
-      "sha256" : "9c58500d058647daa41c498df6ad3b00716a5d87d0651f8c27252722a5b0359d"
+      "sha256" : "dfd31f5cf90a724c4ae30be34f0b639f0c940e0a9a2d75fadd72ac00130de5b5"
     }
   ],
   "minAppVersion" : "0.1",
-  "published" : "2026-12-13",
+  "published" : "2026-12-27",
   "topics" : [
     "af-2023",
     "hfref-2022"
   ],
-  "version" : 3
+  "version" : 4
 }

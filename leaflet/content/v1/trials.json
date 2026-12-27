@@ -33,6 +33,7 @@
       ],
       "relation": "topic",
       "checkedOn": "2026-11-16",
+      "added": "2026-11-16",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": true
@@ -70,6 +71,7 @@
       ],
       "relation": "topic",
       "checkedOn": "2026-11-16",
+      "added": "2026-11-16",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": true
@@ -103,6 +105,7 @@
       ],
       "relation": "supports",
       "checkedOn": "2026-11-16",
+      "added": "2026-11-16",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": true
@@ -137,6 +140,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -171,6 +175,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -205,6 +210,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -239,6 +245,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -273,6 +280,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -311,6 +319,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -345,6 +354,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -375,6 +385,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -409,6 +420,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -439,6 +451,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": true
@@ -469,6 +482,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -499,6 +513,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -529,6 +544,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -563,6 +579,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Heart failure",
       "free": false
@@ -593,6 +610,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Devices and EP",
       "free": true
@@ -627,6 +645,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Devices and EP",
       "free": false
@@ -661,6 +680,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Devices and EP",
       "free": false
@@ -695,6 +715,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Devices and EP",
       "free": false
@@ -730,6 +751,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Valves",
       "free": false
@@ -768,6 +790,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -802,6 +825,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -844,6 +868,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -882,6 +907,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -912,6 +938,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -950,6 +977,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": true
@@ -984,6 +1012,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -1022,6 +1051,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -1052,6 +1082,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Coronary disease",
       "free": false
@@ -1086,6 +1117,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Shock",
       "free": false
@@ -1116,6 +1148,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Shock",
       "free": true
@@ -1150,6 +1183,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Shock",
       "free": false
@@ -1188,6 +1222,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Shock",
       "free": false
@@ -1222,6 +1257,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Lipids and prevention",
       "free": false
@@ -1257,6 +1293,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Lipids and prevention",
       "free": false
@@ -1292,6 +1329,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Lipids and prevention",
       "free": true
@@ -1330,6 +1368,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Lipids and prevention",
       "free": false
@@ -1365,6 +1404,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Lipids and prevention",
       "free": false
@@ -1399,6 +1439,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Hypertension",
       "free": true
@@ -1429,6 +1470,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1467,6 +1509,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1505,6 +1548,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1543,6 +1587,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": true
@@ -1577,6 +1622,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1612,6 +1658,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1646,6 +1693,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Atrial fibrillation",
       "free": false
@@ -1684,6 +1732,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Valves",
       "free": false
@@ -1714,6 +1763,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Valves",
       "free": true
@@ -1752,6 +1802,7 @@
       "recommendationIDs": [],
       "relation": "landmark",
       "checkedOn": "2026-12-04",
+      "added": "2026-12-04",
       "ownerReviewed": false,
       "area": "Valves",
       "free": false
